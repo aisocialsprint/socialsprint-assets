@@ -1,0 +1,45 @@
+[
+  {
+    "kind": "hero",
+    "metaphor": "compare",
+    "file": "hero.jpg",
+    "alt": "In 2026, referrals were rated effective by 74% of B2B sales leaders and reps, cold calls by 47%, and AI-written personalised email by just 8%. Source: ValueSelling Associates and Selling Power.",
+    "bytes": 53643
+  },
+  {
+    "kind": "bars",
+    "file": "01-bars.webp",
+    "alt": "Referrals rated effective by 74% of respondents, cold calls by 47%, AI-written personalised email by 8%.",
+    "after_heading": "What the 2026 data actually shows",
+    "bytes": 33416
+  },
+  {
+    "kind": "big_stat",
+    "file": "02-big_stat.webp",
+    "alt": "40% of sales leaders say reps struggle to handle objections; 46% say reps give up too easily; 39% say reps fear the phone.",
+    "after_heading": "Why AI-written email keeps losing to the phone",
+    "bytes": 40840
+  },
+  {
+    "kind": "quote",
+    "file": "03-quote.webp",
+    "alt": "ValueSelling Associates: human-led prospecting continues to outperform automated approaches.",
+    "after_heading": "Eight years, one point: what hasn't changed since 2018",
+    "bytes": 30832
+  },
+  {
+    "kind": "framework",
+    "file": "04-framework.webp",
+    "alt": "Three changes: protect calling time, invest deliberately in referrals, close the confidence gap with coaching.",
+    "after_heading": "Building a prospecting system that beats the averages",
+    "bytes": 49444
+  },
+  {
+    "kind": "analyser",
+    "file": "zz-analyser.webp",
+    "link": "https://socialsprint.co/profile-analyzer",
+    "alt": "LinkedIn profile score of 73 out of 100. Score your own profile free with the SocialSprint Profile Analyser.",
+    "after_heading": "__END__",
+    "bytes": 63758
+  }
+]

@@ -1,0 +1,57 @@
+{
+ "slug": "cold-calls-beat-ai-emails-2026",
+ "title": "Cold calls beat AI-written emails 6 to 1 in 2026",
+ "hero": {
+  "metaphor": "compare",
+  "rows": [["Referral", 74], ["Cold call", 47], ["AI email", 8]],
+  "value": "8%",
+  "label": "rated AI email effective",
+  "alt": "In 2026, referrals were rated effective by 74% of B2B sales leaders and reps, cold calls by 47%, and AI-written personalised email by just 8%. Source: ValueSelling Associates and Selling Power."
+ },
+ "visuals": [
+  {
+   "type": "bars",
+   "after_heading": "What the 2026 data actually shows",
+   "meta": "2026 ValueSelling / Selling Power survey, 153 respondents",
+   "headline": "Referrals beat cold calls and AI email",
+   "rows": [["Referral", 74], ["Cold call", 47], ["AI email", 8]],
+   "max": 100,
+   "highlight": "max",
+   "source": "Source: ValueSelling Associates and Selling Power, 2026",
+   "alt": "Referrals rated effective by 74% of respondents, cold calls by 47%, AI-written personalised email by 8%."
+  },
+  {
+   "type": "big_stat",
+   "after_heading": "Why AI-written email keeps losing to the phone",
+   "meta": "Where the real gap sits",
+   "value": "40%",
+   "line": "of sales leaders say their reps struggle to handle objections, the exact moment a live call creates and an email cannot.",
+   "chips": ["Objections: 40%", "Give up early: 46%", "Fear the phone: 39%"],
+   "source": "Source: ValueSelling Associates, 2026",
+   "alt": "40% of sales leaders say reps struggle to handle objections; 46% say reps give up too easily; 39% say reps fear the phone."
+  },
+  {
+   "type": "quote",
+   "after_heading": "Eight years, one point: what hasn't changed since 2018",
+   "mode": "org",
+   "name": "ValueSelling Associates",
+   "role": "via Demand Gen Report, 2026",
+   "text": "Human-led prospecting continues to outperform automated approaches.",
+   "source": "Source: Demand Gen Report, 2026",
+   "alt": "ValueSelling Associates: human-led prospecting continues to outperform automated approaches."
+  },
+  {
+   "type": "framework",
+   "after_heading": "Building a prospecting system that beats the averages",
+   "meta": "Three changes the data supports",
+   "headline": "What the data says to change",
+   "items": [
+    {"title": "Protect calling time", "text": "Cold calls rate 5x higher than AI email in this data."},
+    {"title": "Invest in referrals", "text": "Referrals top every channel at 74%, built on relationships."},
+    {"title": "Close the confidence gap", "text": "46% give up early, 39% fear the phone. Coach it, don't buy more tools."}
+   ],
+   "source": "Source: ValueSelling Associates, 2026",
+   "alt": "Three changes: protect calling time, invest deliberately in referrals, close the confidence gap with coaching."
+  }
+ ]
+}
