@@ -1,0 +1,22 @@
+{
+ "slug": "linkedin-posts-with-links-engagement-2026-v2",
+ "title": "LinkedIn links: company pages gain, personal profiles lose",
+ "hero": {"metaphor": "compare", "rows": [["Company pages: link in the body", 151], ["Personal profiles: link in the body", 73]], "value": "−27%", "label": "impressions on personal profiles", "alt": "Personal profile posts with a link lost 27% of impressions, while company page posts with a link gained 51%. Source: Metricool LinkedIn Study 2026."},
+ "visuals": [
+  {"type": "bars", "after_heading": "What Metricool's 2026 study found", "meta": "Impressions vs the average post", "headline": "Same link, opposite result",
+   "rows": [["Company page, link", 151, "+51%"], ["Average post", 100, "Average"], ["Profile, link", 73, "−27%"]], "max": 170,
+   "note": "Index: the average post for each account type = 100.",
+   "source": "Source: Metricool LinkedIn Study 2026 (673,658 posts, 63,108 accounts)", "alt": "Company page posts with a link got 51% more impressions than average; personal profile posts with a link got 27% fewer. Source: Metricool LinkedIn Study 2026."},
+  {"type": "quote", "after_heading": "Why both sides of the argument looked right", "mode": "none", "meta": "Key idea", "text": "Both sides were right, about different accounts.", "source": "Source: Metricool LinkedIn Study 2026", "alt": "Key idea: both sides were right, about different accounts. Source: Metricool LinkedIn Study 2026."},
+  {"type": "big_stat", "after_heading": "Why personal profiles matter more than the link", "meta": "Engagement rate", "value": "63%", "line": "higher engagement rate on personal profiles than on company pages", "chips": ["673,658 posts", "63,108 accounts", "Jan to Feb 2026"], "source": "Source: Metricool LinkedIn Study 2026", "alt": "Personal profiles get a 63% higher engagement rate than company pages. Source: Metricool LinkedIn Study 2026."},
+  {"type": "framework", "after_heading": "What to do on company pages and personal profiles", "meta": "The link rule", "headline": "Where the link goes, by account",
+   "items": [{"title": "Company page", "text": "Put the link in the body, where the reader can see it."},
+             {"title": "Personal profile", "text": "Keep the link out of the body and add it as the first comment."},
+             {"title": "Say where it is", "text": "Tell readers the link is in the first comment."},
+             {"title": "Amplify people", "text": "Use the company page to share what your people post."}],
+   "source": "Source: Metricool LinkedIn Study 2026", "alt": "Four steps: link in the body on company pages, first comment on personal profiles, say where the link is, use the page to amplify people. Source: Metricool LinkedIn Study 2026."},
+  {"type": "checklist", "after_heading": "How to test it on your own account", "meta": "Six-week test", "headline": "What to log for every post",
+   "items": [["Account type and format", "Company page or profile, and the post format"], ["Where the link sits", "In the body or in the first comment"], ["Impressions and link clicks", "From LinkedIn post analytics, not just reactions"], ["The first 48 hours", "Half of a post's impressions land in that window"]],
+   "cta": "More breakdowns like this: socialsprint.co/resources", "alt": "Checklist for a six-week test: account type and format, link placement, impressions and clicks, the first 48 hours. Source: Metricool."}
+ ]
+}

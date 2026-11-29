@@ -1,0 +1,52 @@
+[
+  {
+    "kind": "hero",
+    "metaphor": "compare",
+    "file": "hero.jpg",
+    "alt": "Personal profile posts with a link lost 27% of impressions, while company page posts with a link gained 51%. Source: Metricool LinkedIn Study 2026.",
+    "bytes": 64662
+  },
+  {
+    "kind": "bars",
+    "file": "01-bars.webp",
+    "alt": "Company page posts with a link got 51% more impressions than average; personal profile posts with a link got 27% fewer. Source: Metricool LinkedIn Study 2026.",
+    "after_heading": "What Metricool's 2026 study found",
+    "bytes": 38306
+  },
+  {
+    "kind": "quote",
+    "file": "02-quote.webp",
+    "alt": "Key idea: both sides were right, about different accounts. Source: Metricool LinkedIn Study 2026.",
+    "after_heading": "Why both sides of the argument looked right",
+    "bytes": 23052
+  },
+  {
+    "kind": "big_stat",
+    "file": "03-big_stat.webp",
+    "alt": "Personal profiles get a 63% higher engagement rate than company pages. Source: Metricool LinkedIn Study 2026.",
+    "after_heading": "Why personal profiles matter more than the link",
+    "bytes": 33398
+  },
+  {
+    "kind": "framework",
+    "file": "04-framework.webp",
+    "alt": "Four steps: link in the body on company pages, first comment on personal profiles, say where the link is, use the page to amplify people. Source: Metricool LinkedIn Study 2026.",
+    "after_heading": "What to do on company pages and personal profiles",
+    "bytes": 50250
+  },
+  {
+    "kind": "checklist",
+    "file": "05-checklist.webp",
+    "alt": "Checklist for a six-week test: account type and format, link placement, impressions and clicks, the first 48 hours. Source: Metricool.",
+    "after_heading": "How to test it on your own account",
+    "bytes": 48672
+  },
+  {
+    "kind": "analyser",
+    "file": "zz-analyser.webp",
+    "link": "https://socialsprint.co/profile-analyzer",
+    "alt": "LinkedIn profile score of 73 out of 100. Score your own profile free with the SocialSprint Profile Analyser.",
+    "after_heading": "__END__",
+    "bytes": 63758
+  }
+]
