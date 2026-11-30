@@ -1,0 +1,59 @@
+{
+ "slug": "deal-selectivity-beats-activity-volume-sales",
+ "title": "Deal selectivity beats activity volume in B2B sales",
+ "hero": {
+   "metaphor": "compare",
+   "rows": [["Deals closed", -8], ["Revenue per rep", 61]],
+   "value": "61%",
+   "label": "more revenue per rep",
+   "alt": "Top sales reps closed 8% fewer deals but grew revenue per rep by 61%. Source: Fullcast, 2026 Revenue Benchmark Report."
+ },
+ "visuals": [
+  {
+   "type": "big_stat",
+   "after_heading": "What Fullcast's 2026 benchmark actually measured",
+   "meta": "Fullcast, 2026 Revenue Benchmark Report",
+   "value": "61%",
+   "line": "More revenue per rep, closing 8% fewer deals",
+   "chips": ["$78B pipeline", "361K opps", "2,500 sellers", "8% fewer deals"],
+   "source": "Source: Fullcast, 2026 Revenue Benchmark Report.",
+   "alt": "Fullcast's 2026 benchmark of $78 billion in pipeline across 361,000 opportunities and 2,500 sellers found top reps grew revenue per rep by 61% while closing 8% fewer deals."
+  },
+  {
+   "type": "bars",
+   "after_heading": "Why fewer deals can mean more revenue per rep",
+   "meta": "Ebsta, 2025 Sales Qualification Report",
+   "headline": "Qualification score decides win rate",
+   "rows": [["Well-qualified deals", 50], ["Poorly qualified deals", 8]],
+   "max": 100,
+   "source": "Source: Ebsta, 2025 Sales Qualification Report.",
+   "alt": "Well-qualified B2B deals win at a 50% rate versus 8% for poorly qualified deals. Source: Ebsta, 2025 Sales Qualification Report."
+  },
+  {
+   "type": "framework",
+   "after_heading": "What selectivity looks like inside a pipeline review",
+   "meta": "Weekly habit",
+   "headline": "Three habits that build selectivity",
+   "items": [
+    {"title": "Disqualification list", "text": "Confirm budget, decision-maker, timeline and fit before a deal moves stage."},
+    {"title": "15-min Monday review", "text": "Flag any deal that hasn't moved stage in two or more weeks."},
+    {"title": "Weekly scorecard", "text": "Track qualification notes next to stage and close date."}
+   ],
+   "source": "Source: SocialSprint's analysis of Fullcast and Ebsta, 2026.",
+   "alt": "Three weekly habits that build deal selectivity: a disqualification checklist, a 15-minute Monday review and a shared scorecard."
+  },
+  {
+   "type": "checklist",
+   "after_heading": "Coaching reps to disqualify faster, not sell less",
+   "meta": "Track alongside pipeline volume",
+   "headline": "Two numbers worth tracking",
+   "items": [
+    ["Time-to-disqualify", "How long a bad-fit deal sits in the pipeline before someone calls it"],
+    ["Pipeline re-qualified monthly", "Share of open deals re-scored against the qualification standard each month"],
+    ["Checklist used in every review", "Whether each deal review applies the fit, budget and timeline checklist"]
+   ],
+   "cta": "More breakdowns like this: socialsprint.co/resources",
+   "alt": "Two coaching metrics to track alongside pipeline volume: time-to-disqualify and the share of pipeline re-qualified each month."
+  }
+ ]
+}

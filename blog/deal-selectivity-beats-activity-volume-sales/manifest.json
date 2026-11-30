@@ -1,0 +1,45 @@
+[
+  {
+    "kind": "hero",
+    "metaphor": "compare",
+    "file": "hero.jpg",
+    "alt": "Top sales reps closed 8% fewer deals but grew revenue per rep by 61%. Source: Fullcast, 2026 Revenue Benchmark Report.",
+    "bytes": 54185
+  },
+  {
+    "kind": "big_stat",
+    "file": "01-big_stat.webp",
+    "alt": "Fullcast's 2026 benchmark of $78 billion in pipeline across 361,000 opportunities and 2,500 sellers found top reps grew revenue per rep by 61% while closing 8% fewer deals.",
+    "after_heading": "What Fullcast's 2026 benchmark actually measured",
+    "bytes": 33104
+  },
+  {
+    "kind": "bars",
+    "file": "02-bars.webp",
+    "alt": "Well-qualified B2B deals win at a 50% rate versus 8% for poorly qualified deals. Source: Ebsta, 2025 Sales Qualification Report.",
+    "after_heading": "Why fewer deals can mean more revenue per rep",
+    "bytes": 31282
+  },
+  {
+    "kind": "framework",
+    "file": "03-framework.webp",
+    "alt": "Three weekly habits that build deal selectivity: a disqualification checklist, a 15-minute Monday review and a shared scorecard.",
+    "after_heading": "What selectivity looks like inside a pipeline review",
+    "bytes": 49576
+  },
+  {
+    "kind": "checklist",
+    "file": "04-checklist.webp",
+    "alt": "Two coaching metrics to track alongside pipeline volume: time-to-disqualify and the share of pipeline re-qualified each month.",
+    "after_heading": "Coaching reps to disqualify faster, not sell less",
+    "bytes": 52538
+  },
+  {
+    "kind": "analyser",
+    "file": "zz-analyser.webp",
+    "link": "https://socialsprint.co/profile-analyzer",
+    "alt": "LinkedIn profile score of 73 out of 100. Score your own profile free with the SocialSprint Profile Analyser.",
+    "after_heading": "__END__",
+    "bytes": 63758
+  }
+]
