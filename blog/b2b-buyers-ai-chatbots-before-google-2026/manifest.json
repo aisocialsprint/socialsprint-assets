@@ -1,0 +1,45 @@
+[
+  {
+    "kind": "hero",
+    "metaphor": "waffle",
+    "file": "hero.jpg",
+    "alt": "51% of B2B software buyers now start their research with an AI chatbot more often than with Google. Source: G2, 2026 AI Search Insight Report.",
+    "bytes": 69454
+  },
+  {
+    "kind": "bars",
+    "file": "01-bars.webp",
+    "alt": "51% of B2B buyers start research with an AI chatbot more than Google, 71% use a chatbot at some point, and 80% still touch Google. Source: G2, 2026 AI Search Insight Report.",
+    "after_heading": "What G2's 2026 data actually shows",
+    "bytes": 34404
+  },
+  {
+    "kind": "quote",
+    "file": "02-quote.webp",
+    "alt": "Key idea: AI answer engines are more likely to cite a named LinkedIn profile than a company About page. Source: SocialSprint analysis.",
+    "after_heading": "Where buyers find you first: LinkedIn over the company page",
+    "bytes": 34546
+  },
+  {
+    "kind": "big_stat",
+    "file": "03-big_stat.webp",
+    "alt": "92% of B2B marketing teams have started adapting content for AI search, but most have not assigned an owner for it. Source: SocialSprint analysis.",
+    "after_heading": "The GEO ownership gap inside B2B marketing teams",
+    "bytes": 38732
+  },
+  {
+    "kind": "checklist",
+    "file": "04-checklist.webp",
+    "alt": "A four-step weekly checklist for tracking what AI tools say about your company: assign an owner, ask the questions, log the answers, fix the gaps.",
+    "after_heading": "A practical system, not more software",
+    "bytes": 54956
+  },
+  {
+    "kind": "analyser",
+    "file": "zz-analyser.webp",
+    "link": "https://socialsprint.co/profile-analyzer",
+    "alt": "LinkedIn profile score of 73 out of 100. Score your own profile free with the SocialSprint Profile Analyser.",
+    "after_heading": "__END__",
+    "bytes": 63758
+  }
+]

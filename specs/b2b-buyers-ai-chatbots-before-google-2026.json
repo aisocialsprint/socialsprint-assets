@@ -1,0 +1,61 @@
+{
+ "slug": "b2b-buyers-ai-chatbots-before-google-2026",
+ "title": "B2B buyers ask AI chatbots before Google in 2026",
+ "hero": {
+  "metaphor": "waffle",
+  "pct": 51,
+  "caption": "of B2B buyers",
+  "value": "51%",
+  "label": "start with AI before Google",
+  "alt": "51% of B2B software buyers now start their research with an AI chatbot more often than with Google. Source: G2, 2026 AI Search Insight Report."
+ },
+ "visuals": [
+  {
+   "type": "bars",
+   "after_heading": "What G2's 2026 data actually shows",
+   "meta": "G2, 2026 AI Search Insight Report",
+   "headline": "How B2B buyers research in 2026",
+   "rows": [
+    ["Start with AI chatbot more than Google", 51],
+    ["Use an AI chatbot at some point", 71],
+    ["Still touch Google at some point", 80, "80%"]
+   ],
+   "max": 100,
+   "source": "Source: G2, 2026 AI Search Insight Report (learn.g2.com)",
+   "alt": "51% of B2B buyers start research with an AI chatbot more than Google, 71% use a chatbot at some point, and 80% still touch Google. Source: G2, 2026 AI Search Insight Report."
+  },
+  {
+   "type": "quote",
+   "after_heading": "Where buyers find you first: LinkedIn over the company page",
+   "mode": "none",
+   "meta": "Key idea",
+   "text": "AI answer engines are more likely to cite a named LinkedIn profile than a company About page.",
+   "source": "Source: SocialSprint analysis",
+   "alt": "Key idea: AI answer engines are more likely to cite a named LinkedIn profile than a company About page. Source: SocialSprint analysis."
+  },
+  {
+   "type": "big_stat",
+   "after_heading": "The GEO ownership gap inside B2B marketing teams",
+   "meta": "SocialSprint GEO research",
+   "value": "92%",
+   "line": "of B2B marketing teams have started adapting content for AI search. Most have no one assigned to own it.",
+   "chips": ["GEO adoption", "Ownership gap"],
+   "source": "Source: SocialSprint analysis, GEO adoption in B2B marketing (2026)",
+   "alt": "92% of B2B marketing teams have started adapting content for AI search, but most have not assigned an owner for it. Source: SocialSprint analysis."
+  },
+  {
+   "type": "checklist",
+   "after_heading": "A practical system, not more software",
+   "meta": "Weekly GEO check",
+   "headline": "A 15-minute weekly AI search check",
+   "items": [
+    ["Assign one owner", "RevOps, marketing ops or the founder"],
+    ["Ask AI tools your buyer's questions", "A chatbot plus one answer engine"],
+    ["Log what's accurate vs missing", "A shared spreadsheet, checked weekly"],
+    ["Fix the gaps with specific content", "Especially the rep's LinkedIn presence"]
+   ],
+   "cta": "More breakdowns like this: socialsprint.co/resources",
+   "alt": "A four-step weekly checklist for tracking what AI tools say about your company: assign an owner, ask the questions, log the answers, fix the gaps."
+  }
+ ]
+}
