@@ -1,0 +1,64 @@
+{
+ "slug": "where-b2b-sales-teams-draw-the-line-on-ai-automation",
+ "title": "Where B2B sales teams draw the line on AI automation",
+ "hero": {
+  "metaphor": "split",
+  "pct": 85,
+  "value": "85%",
+  "label": "automate top-of-funnel work",
+  "alt": "85% of sales teams automate top-of-funnel work but keep relationship-building human-led. Source: G2 Research Hub."
+ },
+ "visuals": [
+  {
+   "type": "bars",
+   "after_heading": "What G2's research actually found",
+   "meta": "G2 Research Hub, 2026",
+   "headline": "Where sales teams draw the line",
+   "rows": [
+    ["Automate top-of-funnel work", 85],
+    ["Back full end-to-end automation", 2],
+    ["Say relationships are AI-proof", 79]
+   ],
+   "max": 100,
+   "note": "Same study, three different questions",
+   "source": "Source: G2 Research Hub, AI in sales and marketing study",
+   "alt": "85% of sales teams automate top-of-funnel work, only 2% back full end-to-end automation, and 79% say human relationship-building is the differentiator AI can't replace. Source: G2 Research Hub."
+  },
+  {
+   "type": "big_stat",
+   "after_heading": "Why most sales orgs are stopping short on purpose",
+   "meta": "McKinsey, 2026 B2B Pulse Survey",
+   "value": "10%",
+   "line": "is the ceiling: fewer than this share of B2B orgs have scaled agentic AI in any single function",
+   "chips": ["4,000 surveyed", "13 countries", "59% efficiency", "53% better CX"],
+   "source": "Source: McKinsey, 2026 B2B Pulse Survey",
+   "alt": "Fewer than 10% of B2B organisations have scaled agentic AI in any single function, even as growth champion companies report real efficiency and customer experience gains. Source: McKinsey, 2026 B2B Pulse Survey."
+  },
+  {
+   "type": "framework",
+   "after_heading": "Where the line actually falls in practice",
+   "meta": "A sorting exercise, not a tool purchase",
+   "headline": "Sort each pipeline stage into three lanes",
+   "items": [
+    {"title": "Automate", "text": "Research, enrichment, scoring, scheduling, first-pass qualification."},
+    {"title": "Assist", "text": "AI drafts a first pass, a person reviews before it reaches a buyer."},
+    {"title": "Keep human", "text": "Discovery, negotiation, renewal: where trust is built or tested."}
+   ],
+   "source": "Source: Based on G2 Research Hub's 2026 AI sales automation data",
+   "alt": "A three-lane framework for deciding what to automate, assist, or keep human in a B2B sales pipeline, based on G2 Research Hub's automation data."
+  },
+  {
+   "type": "checklist",
+   "after_heading": "What this means for a team's AI roadmap",
+   "meta": "Sequencing, not a bigger budget",
+   "headline": "A rollout checklist for AI in sales",
+   "items": [
+    ["Start with top-of-funnel", "Enrichment, scoring, scheduling: the work 85% already automate"],
+    ["Pilot relationship AI slowly", "Test against a control group before any wider rollout"],
+    ["Measure reinvested time", "Track deeper discovery and renewal conversations, not automation percentage"]
+   ],
+   "cta": "More breakdowns like this: socialsprint.co/resources",
+   "alt": "A three-item checklist for sequencing AI adoption in B2B sales: start with top-of-funnel automation, pilot relationship AI carefully, and measure what reps do with the time it frees up."
+  }
+ ]
+}

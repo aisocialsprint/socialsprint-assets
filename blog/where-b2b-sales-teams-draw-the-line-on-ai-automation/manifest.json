@@ -1,0 +1,45 @@
+[
+  {
+    "kind": "hero",
+    "metaphor": "split",
+    "file": "hero.jpg",
+    "alt": "85% of sales teams automate top-of-funnel work but keep relationship-building human-led. Source: G2 Research Hub.",
+    "bytes": 52911
+  },
+  {
+    "kind": "bars",
+    "file": "01-bars.webp",
+    "alt": "85% of sales teams automate top-of-funnel work, only 2% back full end-to-end automation, and 79% say human relationship-building is the differentiator AI can't replace. Source: G2 Research Hub.",
+    "after_heading": "What G2's research actually found",
+    "bytes": 37122
+  },
+  {
+    "kind": "big_stat",
+    "file": "02-big_stat.webp",
+    "alt": "Fewer than 10% of B2B organisations have scaled agentic AI in any single function, even as growth champion companies report real efficiency and customer experience gains. Source: McKinsey, 2026 B2B Pulse Survey.",
+    "after_heading": "Why most sales orgs are stopping short on purpose",
+    "bytes": 38184
+  },
+  {
+    "kind": "framework",
+    "file": "03-framework.webp",
+    "alt": "A three-lane framework for deciding what to automate, assist, or keep human in a B2B sales pipeline, based on G2 Research Hub's automation data.",
+    "after_heading": "Where the line actually falls in practice",
+    "bytes": 51282
+  },
+  {
+    "kind": "checklist",
+    "file": "04-checklist.webp",
+    "alt": "A three-item checklist for sequencing AI adoption in B2B sales: start with top-of-funnel automation, pilot relationship AI carefully, and measure what reps do with the time it frees up.",
+    "after_heading": "What this means for a team's AI roadmap",
+    "bytes": 51782
+  },
+  {
+    "kind": "analyser",
+    "file": "zz-analyser.webp",
+    "link": "https://socialsprint.co/profile-analyzer",
+    "alt": "LinkedIn profile score of 73 out of 100. Score your own profile free with the SocialSprint Profile Analyser.",
+    "after_heading": "__END__",
+    "bytes": 63758
+  }
+]
