@@ -1,0 +1,52 @@
+[
+  {
+    "kind": "hero",
+    "metaphor": "compare",
+    "file": "hero.jpg",
+    "alt": "AI-written cold emails are flagged as spam at 8% versus 3% for human-written ones. Source: Digital Applied, 2026.",
+    "bytes": 53134
+  },
+  {
+    "kind": "bars",
+    "file": "01-bars.webp",
+    "alt": "AI-written cold emails reply at 4.1% versus 5.2% for human-written ones in a 2026 benchmark. Source: Digital Applied.",
+    "after_heading": "Reply rates are converging, but humans still win",
+    "bytes": 27502
+  },
+  {
+    "kind": "quote",
+    "file": "02-quote.webp",
+    "alt": "Key idea: AI and human cold emails had identical 6% bounce rates, but AI copy was flagged as spam far more often. Source: Digital Applied, 2026.",
+    "after_heading": "The real risk isn't replies. It's spam flags",
+    "bytes": 32874
+  },
+  {
+    "kind": "bars",
+    "file": "03-bars.webp",
+    "alt": "AI-written cold email replies at 6.1% in SaaS but only 1.9% in financial services. Source: Digital Applied, 2026.",
+    "after_heading": "Why industry and cadence change the numbers",
+    "bytes": 27674
+  },
+  {
+    "kind": "framework",
+    "file": "04-framework.webp",
+    "alt": "Three practical fixes for teams scaling AI into cold email outbound, based on the 2026 Digital Applied benchmark.",
+    "after_heading": "What this means for your outbound system",
+    "bytes": 42932
+  },
+  {
+    "kind": "checklist",
+    "file": "05-checklist.webp",
+    "alt": "A three-point checklist for protecting shared sending-domain reputation when AI drafts cold email copy.",
+    "after_heading": "Why domain reputation is the metric that bites later",
+    "bytes": 44170
+  },
+  {
+    "kind": "analyser",
+    "file": "zz-analyser.webp",
+    "link": "https://socialsprint.co/profile-analyzer",
+    "alt": "LinkedIn profile score of 73 out of 100. Score your own profile free with the SocialSprint Profile Analyser.",
+    "after_heading": "__END__",
+    "bytes": 63758
+  }
+]

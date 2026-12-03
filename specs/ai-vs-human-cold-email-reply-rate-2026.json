@@ -1,0 +1,71 @@
+{
+ "slug": "ai-vs-human-cold-email-reply-rate-2026",
+ "title": "AI vs human cold email: the 2026 reply rate data",
+ "hero": {
+  "metaphor": "compare",
+  "rows": [["Human email", 3], ["AI email", 8]],
+  "value": "8%",
+  "label": "of AI cold emails flagged as spam",
+  "alt": "AI-written cold emails are flagged as spam at 8% versus 3% for human-written ones. Source: Digital Applied, 2026."
+ },
+ "visuals": [
+  {
+   "type": "bars",
+   "after_heading": "Reply rates are converging, but humans still win",
+   "meta": "2026 benchmark",
+   "headline": "AI closes the reply gap, but trails",
+   "rows": [["AI-written", 4.1, "4.1%"], ["Human-written", 5.2, "5.2%"]],
+   "max": 10,
+   "note": "Gap: 2.0pp in 2024, 1.1pp in 2026",
+   "source": "Source: Digital Applied, 2026",
+   "alt": "AI-written cold emails reply at 4.1% versus 5.2% for human-written ones in a 2026 benchmark. Source: Digital Applied."
+  },
+  {
+   "type": "quote",
+   "after_heading": "The real risk isn't replies. It's spam flags",
+   "mode": "none",
+   "meta": "Key idea",
+   "text": "Bounce rates were identical at 6%. The spam flag gap is about the content, not the list.",
+   "source": "Source: Digital Applied, 2026",
+   "alt": "Key idea: AI and human cold emails had identical 6% bounce rates, but AI copy was flagged as spam far more often. Source: Digital Applied, 2026."
+  },
+  {
+   "type": "bars",
+   "after_heading": "Why industry and cadence change the numbers",
+   "meta": "By industry",
+   "headline": "AI reply rates swing hard by industry",
+   "rows": [["SaaS", 6.1, "6.1%"], ["Financial services", 1.9, "1.9%"]],
+   "max": 10,
+   "avg": {"value": 5.2, "label": "Human baseline: 5.2%"},
+   "source": "Source: Digital Applied, 2026 (secondary reporting)",
+   "alt": "AI-written cold email replies at 6.1% in SaaS but only 1.9% in financial services. Source: Digital Applied, 2026."
+  },
+  {
+   "type": "framework",
+   "after_heading": "What this means for your outbound system",
+   "meta": "Action plan",
+   "headline": "Three fixes before scaling AI outbound",
+   "items": [
+    {"title": "Track spam rate", "text": "Pull complaint data weekly, not just opens and replies."},
+    {"title": "Review before send", "text": "Pair AI drafts with human editing, every time."},
+    {"title": "Fix cadence first", "text": "Space sends further apart before rewriting copy."}
+   ],
+   "source": "Source: Digital Applied, 2026",
+   "alt": "Three practical fixes for teams scaling AI into cold email outbound, based on the 2026 Digital Applied benchmark."
+  },
+  {
+   "type": "checklist",
+   "after_heading": "Why domain reputation is the metric that bites later",
+   "meta": "Before you scale",
+   "headline": "Domain reputation checklist",
+   "items": [
+    ["Shared domains", "One flagged AI sequence can hurt every rep sending from it"],
+    ["Recovery is slow", "Reputation rebuilds over weeks, not days"],
+    ["Same gate for everyone", "Route AI-drafted copy through review regardless of sender"]
+   ],
+   "cta": "More breakdowns like this: socialsprint.co/resources",
+   "source": "Source: Digital Applied, 2026",
+   "alt": "A three-point checklist for protecting shared sending-domain reputation when AI drafts cold email copy."
+  }
+ ]
+}
