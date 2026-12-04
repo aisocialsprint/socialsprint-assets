@@ -1,0 +1,45 @@
+[
+  {
+    "kind": "hero",
+    "metaphor": "waffle",
+    "file": "hero.jpg",
+    "alt": "92% of employee advocacy programmes now use AI to produce content, DSMN8's 2026 benchmark finds.",
+    "bytes": 80287
+  },
+  {
+    "kind": "bars",
+    "file": "01-bars.webp",
+    "alt": "92% of employee advocacy programmes use AI, 94% of employees felt it helped their career, and 33% say sales is the most active advocate group. Source: DSMN8.",
+    "after_heading": "What the 2026 benchmark actually found",
+    "bytes": 37620
+  },
+  {
+    "kind": "framework",
+    "file": "02-framework.webp",
+    "alt": "Three common AI uses inside employee advocacy programmes: drafting variations, matching tone to role, and summarising source material. Source: DSMN8.",
+    "after_heading": "What AI is actually doing inside these programmes",
+    "bytes": 52854
+  },
+  {
+    "kind": "people",
+    "file": "03-people.webp",
+    "alt": "94%, or roughly 9.4 in 10, of employees who take part in advocacy say posting on LinkedIn has benefited their own career. Source: DSMN8.",
+    "after_heading": "The career case employees are making for themselves",
+    "bytes": 45532
+  },
+  {
+    "kind": "checklist",
+    "file": "04-checklist.webp",
+    "alt": "A four-step weekly checklist for running an AI-assisted employee advocacy programme: pick one source, draft variations, edit before posting, and track who's posting.",
+    "after_heading": "Building an AI-assisted advocacy practice without losing your voice",
+    "bytes": 46154
+  },
+  {
+    "kind": "analyser",
+    "file": "zz-analyser.webp",
+    "link": "https://socialsprint.co/profile-analyzer",
+    "alt": "LinkedIn profile score of 73 out of 100. Score your own profile free with the SocialSprint Profile Analyser.",
+    "after_heading": "__END__",
+    "bytes": 63758
+  }
+]

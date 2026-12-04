@@ -1,0 +1,66 @@
+{
+  "slug": "employee-advocacy-ai-benchmark-2026",
+  "title": "92% of employee advocacy programmes now run on AI",
+  "hero": {
+    "metaphor": "waffle",
+    "pct": 92,
+    "caption": "of advocacy programmes",
+    "value": "92%",
+    "label": "now use AI to produce content",
+    "alt": "92% of employee advocacy programmes now use AI to produce content, DSMN8's 2026 benchmark finds."
+  },
+  "visuals": [
+    {
+      "type": "bars",
+      "after_heading": "What the 2026 benchmark actually found",
+      "meta": "2026 Employee Advocacy Benchmark",
+      "headline": "DSMN8's 2026 benchmark, in three numbers",
+      "rows": [
+        ["Programmes using AI for content", 92],
+        ["Employees who felt a career benefit", 94],
+        ["Say sales is most active", 33]
+      ],
+      "max": 100,
+      "source": "Source: DSMN8, 2026 Employee Advocacy Benchmark Report",
+      "alt": "92% of employee advocacy programmes use AI, 94% of employees felt it helped their career, and 33% say sales is the most active advocate group. Source: DSMN8."
+    },
+    {
+      "type": "framework",
+      "after_heading": "What AI is actually doing inside these programmes",
+      "meta": "Inside the AI-assisted workflow",
+      "headline": "Three ways AI shows up in advocacy content",
+      "items": [
+        {"title": "Drafting variations", "text": "One source becomes several differently worded drafts."},
+        {"title": "Matching tone to role", "text": "Sales and marketing versions from the same source."},
+        {"title": "Summarising sources", "text": "Long reports become a short, postable insight."}
+      ],
+      "source": "Source: DSMN8, 2026 Employee Advocacy Benchmark Report",
+      "alt": "Three common AI uses inside employee advocacy programmes: drafting variations, matching tone to role, and summarising source material. Source: DSMN8."
+    },
+    {
+      "type": "people",
+      "after_heading": "The career case employees are making for themselves",
+      "count": 9.4,
+      "in_label": "Felt it helped",
+      "out_label": "No career benefit",
+      "meta": "2026 Employee Advocacy Benchmark",
+      "headline": "9.4 in 10 employees say posting helped their career",
+      "source": "Source: DSMN8, 2026 Employee Advocacy Benchmark Report",
+      "alt": "94%, or roughly 9.4 in 10, of employees who take part in advocacy say posting on LinkedIn has benefited their own career. Source: DSMN8."
+    },
+    {
+      "type": "checklist",
+      "after_heading": "Building an AI-assisted advocacy practice without losing your voice",
+      "meta": "Keep it running",
+      "headline": "A weekly advocacy checklist",
+      "items": [
+        ["Pick one source", "A report, release, or stat worth sharing"],
+        ["Draft 2-3 variations", "Use AI for first drafts, not final copy"],
+        ["Edit before posting", "Keep it in the advocate's own voice"],
+        ["Track who's posting", "A simple log beats platform analytics"]
+      ],
+      "cta": "More breakdowns like this: socialsprint.co/resources",
+      "alt": "A four-step weekly checklist for running an AI-assisted employee advocacy programme: pick one source, draft variations, edit before posting, and track who's posting."
+    }
+  ]
+}
