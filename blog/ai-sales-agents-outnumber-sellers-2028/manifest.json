@@ -1,0 +1,45 @@
+[
+  {
+    "kind": "hero",
+    "metaphor": "compare",
+    "file": "hero.jpg",
+    "alt": "Gartner predicts AI sales agents will outnumber human sellers 10 to 1 by 2028, but fewer than 40% of sellers report real productivity gains from AI agents today. Source: Gartner, 2026.",
+    "bytes": 51906
+  },
+  {
+    "kind": "big_stat",
+    "file": "01-big_stat.webp",
+    "alt": "Fewer than 40% of sellers say AI agents have improved their productivity, even as Gartner predicts agents will outnumber sellers 10 to 1 by 2028. Source: Gartner.",
+    "after_heading": "The forecast that is rattling sales leaders",
+    "bytes": 38670
+  },
+  {
+    "kind": "bars",
+    "file": "02-bars.webp",
+    "alt": "54% of sellers have used an AI agent, but only 17% of organisations have deployed one and just 11% have one in production. Source: Salesforce; Datagrid.",
+    "after_heading": "Where the real gap sits: experimentation versus infrastructure",
+    "bytes": 33066
+  },
+  {
+    "kind": "people",
+    "file": "03-people.webp",
+    "alt": "Only 20.6% of revenue leaders call their AI deployments production-ready, even though 100% use AI somewhere in the revenue process. Source: Salesloft.",
+    "after_heading": "Why \"production-ready\" is a low bar, and most AI still misses it",
+    "bytes": 37146
+  },
+  {
+    "kind": "framework",
+    "file": "04-framework.webp",
+    "alt": "Sales orgs that build AI-guided next best action into rep workflow are 2.6 times more likely to hit growth targets. Source: Gartner.",
+    "after_heading": "What actually closes the productivity gap",
+    "bytes": 46364
+  },
+  {
+    "kind": "analyser",
+    "file": "zz-analyser.webp",
+    "link": "https://socialsprint.co/profile-analyzer",
+    "alt": "LinkedIn profile score of 73 out of 100. Score your own profile free with the SocialSprint Profile Analyser.",
+    "after_heading": "__END__",
+    "bytes": 63758
+  }
+]

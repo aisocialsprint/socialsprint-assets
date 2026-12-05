@@ -1,0 +1,57 @@
+{
+ "slug": "ai-sales-agents-outnumber-sellers-2028",
+ "title": "AI sales agents to outnumber sellers by 2028",
+ "hero": {
+  "metaphor": "compare",
+  "rows": [["Human sellers today", 1], ["AI agents by 2028", 10]],
+  "value": "10:1",
+  "label": "AI agents for every seller by 2028",
+  "alt": "Gartner predicts AI sales agents will outnumber human sellers 10 to 1 by 2028, but fewer than 40% of sellers report real productivity gains from AI agents today. Source: Gartner, 2026."
+ },
+ "visuals": [
+  {
+   "type": "big_stat",
+   "after_heading": "The forecast that is rattling sales leaders",
+   "meta": "The productivity gap",
+   "value": "<40%",
+   "line": "of sellers say AI agents have actually improved their productivity, even as Gartner expects agents to outnumber sellers 10 to 1 by 2028.",
+   "chips": ["10:1 agents to sellers by 2028"],
+   "source": "Source: Gartner, 2026",
+   "alt": "Fewer than 40% of sellers say AI agents have improved their productivity, even as Gartner predicts agents will outnumber sellers 10 to 1 by 2028. Source: Gartner."
+  },
+  {
+   "type": "bars",
+   "after_heading": "Where the real gap sits: experimentation versus infrastructure",
+   "meta": "The adoption gap",
+   "headline": "Usage is common. Deployment isn't.",
+   "rows": [["Sellers who've used an AI agent", 54], ["Orgs with one deployed", 17], ["Orgs with one in production", 11]],
+   "max": 100,
+   "source": "Source: Salesforce State of Sales, 2026; Datagrid, 2026",
+   "alt": "54% of sellers have used an AI agent, but only 17% of organisations have deployed one and just 11% have one in production. Source: Salesforce; Datagrid."
+  },
+  {
+   "type": "people",
+   "after_heading": "Why \"production-ready\" is a low bar, and most AI still misses it",
+   "meta": "The production-ready gap",
+   "headline": "Only 2 in 10 revenue leaders call their AI production-ready",
+   "count": 2.06,
+   "in_label": "Production-ready",
+   "out_label": "Still a pilot",
+   "source": "Source: Salesloft 2026 US Revenue Benchmark Report",
+   "alt": "Only 20.6% of revenue leaders call their AI deployments production-ready, even though 100% use AI somewhere in the revenue process. Source: Salesloft."
+  },
+  {
+   "type": "framework",
+   "after_heading": "What actually closes the productivity gap",
+   "meta": "Closing the gap",
+   "headline": "Three shifts behind the 2.6x growth gap",
+   "items": [
+    {"title": "Team standard", "text": "Pick one workflow and train the whole team, not just the enthusiasts."},
+    {"title": "Define \"done\"", "text": "An owner, a measured outcome, a review cadence, before you deploy."},
+    {"title": "Build it in", "text": "Put AI guidance inside the CRM or pipeline view reps already use."}
+   ],
+   "source": "Source: Gartner, 2026",
+   "alt": "Sales orgs that build AI-guided next best action into rep workflow are 2.6 times more likely to hit growth targets. Source: Gartner."
+  }
+ ]
+}
