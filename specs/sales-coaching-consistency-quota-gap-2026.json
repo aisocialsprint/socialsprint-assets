@@ -1,0 +1,72 @@
+{
+  "slug": "sales-coaching-consistency-quota-gap-2026",
+  "title": "Sales coaching consistency: the 14-point quota gap",
+  "hero": {
+    "metaphor": "gauge",
+    "pct": 38,
+    "end_label": "Target: every manager",
+    "value": "38%",
+    "label": "of orgs coach consistently",
+    "alt": "Only 38% of sales organisations apply their coaching framework consistently across every manager. Source: Ambition, 2026 State of Sales Coaching."
+  },
+  "visuals": [
+    {
+      "type": "bars",
+      "after_heading": "Why a framework on paper doesn't close the gap",
+      "meta": "Ambition, 2026 State of Sales Coaching",
+      "headline": "Framework vs consistent use",
+      "rows": [["Have a framework", 77], ["Apply it consistently", 38]],
+      "max": 100,
+      "note": "A 39-point gap between having a framework and running it the same way every week.",
+      "source": "Source: Ambition, 2026 State of Sales Coaching (312 revenue leaders)",
+      "alt": "77% of sales orgs have a coaching framework, but only 38% apply it consistently across every manager. Source: Ambition, 2026 State of Sales Coaching."
+    },
+    {
+      "type": "people",
+      "after_heading": "The data: consistency beats frequency",
+      "meta": "Ambition, 2026 State of Sales Coaching",
+      "headline": "Orgs hitting 71%+ quota attainment",
+      "count": 4,
+      "in_label": "Very consistent coaching",
+      "out_label": "Highly variable coaching",
+      "source": "Source: Ambition, 2026 State of Sales Coaching",
+      "alt": "40% of orgs with very consistent coaching quality hit 71%+ quota attainment, versus 26% of orgs with highly variable coaching quality. Source: Ambition, 2026 State of Sales Coaching."
+    },
+    {
+      "type": "quote",
+      "after_heading": "Why this still comes down to the manager, not the tool",
+      "mode": "none",
+      "meta": "Key idea",
+      "text": "The 39-point gap between having a framework and applying it is a management discipline problem before it is a tooling problem.",
+      "source": "SocialSprint analysis of Ambition's 2026 State of Sales Coaching data",
+      "alt": "Key idea: the coaching consistency gap is a management discipline problem before it is a tooling problem."
+    },
+    {
+      "type": "framework",
+      "after_heading": "What a consistent coaching system looks like in practice",
+      "meta": "Four habits of consistent teams",
+      "headline": "Closing the gap without new tools",
+      "items": [
+        {"title": "One scorecard", "text": "Three to five criteria, used by every manager on every rep."},
+        {"title": "Fixed cadence", "text": "A weekly review slot protected like a forecast call."},
+        {"title": "Keep a record", "text": "Log who got coached, and on what, every week."},
+        {"title": "Skip-level check", "text": "A manager's manager compares logs against what reps report."}
+      ],
+      "source": "Source: SocialSprint analysis of Ambition's 2026 State of Sales Coaching data",
+      "alt": "Four habits that close the sales coaching consistency gap: one scorecard, a fixed cadence, a record of coaching, and a skip-level check."
+    },
+    {
+      "type": "checklist",
+      "after_heading": "Where coaching consistency breaks down for social selling specifically",
+      "meta": "Extend the scorecard",
+      "headline": "Add social selling to the same scorecard",
+      "items": [
+        ["Posted this week", "Track it on the same weekly scorecard as calls and emails"],
+        ["Engaged 10 target accounts", "Log LinkedIn engagement with named accounts, not just activity volume"],
+        ["Logged on one scorecard", "Same weekly review as the rest of the coaching record, not a separate list"]
+      ],
+      "cta": "More breakdowns like this: socialsprint.co/resources",
+      "alt": "Extending a sales coaching scorecard with two social selling lines: weekly posting and engagement with ten target accounts."
+    }
+  ]
+}

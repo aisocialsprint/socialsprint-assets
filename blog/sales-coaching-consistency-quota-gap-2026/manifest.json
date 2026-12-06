@@ -1,0 +1,52 @@
+[
+  {
+    "kind": "hero",
+    "metaphor": "gauge",
+    "file": "hero.jpg",
+    "alt": "Only 38% of sales organisations apply their coaching framework consistently across every manager. Source: Ambition, 2026 State of Sales Coaching.",
+    "bytes": 57099
+  },
+  {
+    "kind": "bars",
+    "file": "01-bars.webp",
+    "alt": "77% of sales orgs have a coaching framework, but only 38% apply it consistently across every manager. Source: Ambition, 2026 State of Sales Coaching.",
+    "after_heading": "Why a framework on paper doesn't close the gap",
+    "bytes": 40672
+  },
+  {
+    "kind": "people",
+    "file": "02-people.webp",
+    "alt": "40% of orgs with very consistent coaching quality hit 71%+ quota attainment, versus 26% of orgs with highly variable coaching quality. Source: Ambition, 2026 State of Sales Coaching.",
+    "after_heading": "The data: consistency beats frequency",
+    "bytes": 39366
+  },
+  {
+    "kind": "quote",
+    "file": "03-quote.webp",
+    "alt": "Key idea: the coaching consistency gap is a management discipline problem before it is a tooling problem.",
+    "after_heading": "Why this still comes down to the manager, not the tool",
+    "bytes": 48180
+  },
+  {
+    "kind": "framework",
+    "file": "04-framework.webp",
+    "alt": "Four habits that close the sales coaching consistency gap: one scorecard, a fixed cadence, a record of coaching, and a skip-level check.",
+    "after_heading": "What a consistent coaching system looks like in practice",
+    "bytes": 58582
+  },
+  {
+    "kind": "checklist",
+    "file": "05-checklist.webp",
+    "alt": "Extending a sales coaching scorecard with two social selling lines: weekly posting and engagement with ten target accounts.",
+    "after_heading": "Where coaching consistency breaks down for social selling specifically",
+    "bytes": 52536
+  },
+  {
+    "kind": "analyser",
+    "file": "zz-analyser.webp",
+    "link": "https://socialsprint.co/profile-analyzer",
+    "alt": "LinkedIn profile score of 73 out of 100. Score your own profile free with the SocialSprint Profile Analyser.",
+    "after_heading": "__END__",
+    "bytes": 63758
+  }
+]
