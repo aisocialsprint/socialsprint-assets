@@ -1,0 +1,45 @@
+[
+  {
+    "kind": "hero",
+    "metaphor": "split",
+    "file": "hero.jpg",
+    "alt": "Elite sellers spend close to 50% of their time with customers. Source: Fullcast, 2026.",
+    "bytes": 50367
+  },
+  {
+    "kind": "big_stat",
+    "file": "01-big_stat.webp",
+    "alt": "Elite sellers outsell everyone else by 10x. 14% of sellers generate 80% of new-logo revenue, from $48bn in pipeline analysed. Source: Fullcast, 2026.",
+    "after_heading": "The 10x gap, by the numbers",
+    "bytes": 30606
+  },
+  {
+    "kind": "bars",
+    "file": "02-bars.webp",
+    "alt": "Non-selling work consumes about 67% of the average sales team's time, leaving around 33% for actual selling. Source: McKinsey.",
+    "after_heading": "It is not talent. It is where the hours go",
+    "bytes": 24114
+  },
+  {
+    "kind": "checklist",
+    "file": "03-checklist.webp",
+    "alt": "Three patterns eat the average rep's week: admin before customer contact, dead deals left open, and tooling going under-used.",
+    "after_heading": "Where the average rep's week actually goes",
+    "bytes": 50760
+  },
+  {
+    "kind": "framework",
+    "file": "04-framework.webp",
+    "alt": "Three moves close the performance gap this week: track customer time, audit the admin tax, and disqualify weak deals early.",
+    "after_heading": "What a sales manager does with this on Monday",
+    "bytes": 39078
+  },
+  {
+    "kind": "analyser",
+    "file": "zz-analyser.webp",
+    "link": "https://socialsprint.co/profile-analyzer",
+    "alt": "LinkedIn profile score of 73 out of 100. Score your own profile free with the SocialSprint Profile Analyser.",
+    "after_heading": "__END__",
+    "bytes": 63758
+  }
+]

@@ -1,0 +1,20 @@
+{
+ "slug": "top-b2b-sales-reps-outsell-everyone-else-10x",
+ "title": "Why top B2B sales reps outsell everyone else 10x",
+ "hero": {"metaphor": "split", "pct": 50, "value": "50%", "label": "elite sellers' time with customers", "alt": "Elite sellers spend close to 50% of their time with customers. Source: Fullcast, 2026."},
+ "visuals": [
+  {"type": "big_stat", "after_heading": "The 10x gap, by the numbers", "meta": "Fullcast, 2026 benchmark",
+   "value": "10x", "line": "the performance gap between elite sellers and everyone else",
+   "chips": ["14% of sellers", "80% of revenue", "$48bn pipeline"],
+   "source": "Source: Fullcast, 2026 sales performance benchmark", "alt": "Elite sellers outsell everyone else by 10x. 14% of sellers generate 80% of new-logo revenue, from $48bn in pipeline analysed. Source: Fullcast, 2026."},
+  {"type": "bars", "after_heading": "It is not talent. It is where the hours go", "meta": "McKinsey research",
+   "headline": "Where the average week goes", "rows": [["Non-selling work", 67], ["Actual selling", 33]], "max": 100,
+   "source": "Source: McKinsey", "alt": "Non-selling work consumes about 67% of the average sales team's time, leaving around 33% for actual selling. Source: McKinsey."},
+  {"type": "checklist", "after_heading": "Where the average rep's week actually goes", "meta": "Three patterns",
+   "headline": "What eats the average rep's week", "items": [["Admin absorbs the morning", "CRM updates and status reporting before any customer contact"], ["Dead deals stay open", "Weak opportunities sit in the pipeline instead of being closed out"], ["Tooling goes under-used", "Logging into five systems eats the same hours top performers protect"]],
+   "cta": "More breakdowns like this: socialsprint.co/resources", "alt": "Three patterns eat the average rep's week: admin before customer contact, dead deals left open, and tooling going under-used."},
+  {"type": "framework", "after_heading": "What a sales manager does with this on Monday", "meta": "Three moves",
+   "headline": "Close the gap this week", "items": [{"title": "Track customer time", "text": "Add hours spent with customers to the scorecard"}, {"title": "Audit the admin tax", "text": "Log a day's non-customer tasks, then cut them"}, {"title": "Disqualify early", "text": "Kill weak deals in every pipeline review"}],
+   "source": "Source: Fullcast, 2026", "alt": "Three moves close the performance gap this week: track customer time, audit the admin tax, and disqualify weak deals early."}
+ ]
+}
