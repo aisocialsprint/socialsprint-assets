@@ -1,0 +1,45 @@
+[
+  {
+    "kind": "hero",
+    "metaphor": "split",
+    "file": "hero.jpg",
+    "alt": "Sellers spend less than 15% of their time on deals that actually generate revenue, per Fullcast benchmark data.",
+    "bytes": 51231
+  },
+  {
+    "kind": "big_stat",
+    "file": "01-big_stat.webp",
+    "alt": "Sellers spend less than 15% of their time on deals that actually generate revenue. Source: Fullcast.",
+    "after_heading": "The data: where the week actually goes",
+    "bytes": 31228
+  },
+  {
+    "kind": "people",
+    "file": "02-people.webp",
+    "alt": "78.3% of sellers missed quota in 2025, per Fullcast's 2026 Revenue Benchmark Report.",
+    "after_heading": "The quota cost of chasing the wrong deals",
+    "bytes": 39514
+  },
+  {
+    "kind": "framework",
+    "file": "03-framework.webp",
+    "alt": "Three reasons sales teams keep spending time on deals that will not close: no disqualification criteria, activity rewarded over judgement, and managers coaching the forecast instead of time spend.",
+    "after_heading": "Why reps keep working deals that will not close",
+    "bytes": 43448
+  },
+  {
+    "kind": "checklist",
+    "file": "04-checklist.webp",
+    "alt": "A four-step weekly system for catching deals that are unlikely to close before they consume more of a rep's time.",
+    "after_heading": "A weekly system that catches this early",
+    "bytes": 49940
+  },
+  {
+    "kind": "analyser",
+    "file": "zz-analyser.webp",
+    "link": "https://socialsprint.co/profile-analyzer",
+    "alt": "LinkedIn profile score of 73 out of 100. Score your own profile free with the SocialSprint Profile Analyser.",
+    "after_heading": "__END__",
+    "bytes": 63758
+  }
+]

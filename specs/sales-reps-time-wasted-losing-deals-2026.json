@@ -1,0 +1,61 @@
+{
+ "slug": "sales-reps-time-wasted-losing-deals-2026",
+ "title": "Why sales reps spend twice as long on deals they lose",
+ "hero": {
+  "metaphor": "split",
+  "pct": 15,
+  "value": "15%",
+  "label": "of time goes to deals that pay off",
+  "alt": "Sellers spend less than 15% of their time on deals that actually generate revenue, per Fullcast benchmark data."
+ },
+ "visuals": [
+  {
+   "type": "big_stat",
+   "after_heading": "The data: where the week actually goes",
+   "meta": "The benchmark number",
+   "value": "15%",
+   "line": "of a seller's week goes to deals that actually generate revenue",
+   "chips": ["2x time on losing deals", "650,000+ opportunities"],
+   "source": "Source: Fullcast, Sales Performance Benchmarking",
+   "alt": "Sellers spend less than 15% of their time on deals that actually generate revenue. Source: Fullcast."
+  },
+  {
+   "type": "people",
+   "after_heading": "The quota cost of chasing the wrong deals",
+   "meta": "Fullcast, 2026 Revenue Benchmark Report",
+   "headline": "Most sellers missed quota in 2025",
+   "count": 7.8,
+   "in_label": "Missed quota",
+   "out_label": "Hit quota",
+   "source": "Source: Fullcast, 2026 Revenue Benchmark Report",
+   "alt": "78.3% of sellers missed quota in 2025, per Fullcast's 2026 Revenue Benchmark Report."
+  },
+  {
+   "type": "framework",
+   "after_heading": "Why reps keep working deals that will not close",
+   "meta": "Why it happens",
+   "headline": "Three reasons the time keeps drifting",
+   "items": [
+    {"title": "No criteria", "text": "No shared signal for when to walk away from a deal"},
+    {"title": "Activity over judgement", "text": "Reviews reward deal volume, not deal quality"},
+    {"title": "Forecast, not time", "text": "Managers ask if it closes, rarely how much time it took"}
+   ],
+   "source": "Source: SocialSprint analysis",
+   "alt": "Three reasons sales teams keep spending time on deals that will not close: no disqualification criteria, activity rewarded over judgement, and managers coaching the forecast instead of time spend."
+  },
+  {
+   "type": "checklist",
+   "after_heading": "A weekly system that catches this early",
+   "meta": "How to fix it",
+   "headline": "The weekly system",
+   "items": [
+    ["15-minute Monday review", "What happened, what's next, when it's booked"],
+    ["Write disqualification criteria", "Agree 3 to 4 signals as a team, once"],
+    ["Cap active deals per rep", "A smaller, qualified pipeline is easier to work"],
+    ["Track hours, not just stage", "Note the top 3 deals worked each week"]
+   ],
+   "cta": "More breakdowns like this: socialsprint.co/resources",
+   "alt": "A four-step weekly system for catching deals that are unlikely to close before they consume more of a rep's time."
+  }
+ ]
+}
