@@ -1,0 +1,45 @@
+[
+  {
+    "kind": "hero",
+    "metaphor": "waffle",
+    "file": "hero.jpg",
+    "alt": "LinkedIn video posts get 84% more engagement than text posts, per Buffer's analysis of over 2 million posts.",
+    "bytes": 81663
+  },
+  {
+    "kind": "big_stat",
+    "file": "01-big_stat.webp",
+    "alt": "Accounts posting 11 or more times a week see nearly 3x the engagements per post of once-a-week posters, per Buffer.",
+    "after_heading": "What Buffer's 2 Million Post Study Actually Found",
+    "bytes": 33098
+  },
+  {
+    "kind": "bars",
+    "file": "02-bars.webp",
+    "alt": "Images get 72% more engagement than text, video 84% more, and carousel or document posts 278% more than video on LinkedIn.",
+    "after_heading": "Format Beats Frequency: Carousels Lead by a Wide Margin",
+    "bytes": 40400
+  },
+  {
+    "kind": "framework",
+    "file": "03-framework.webp",
+    "alt": "Four habits for a sustainable LinkedIn posting cadence: batch thinking weekly, default to carousels, track the format mix, and run a short Monday check-in.",
+    "after_heading": "Building a Posting Cadence a Sales Team Can Actually Sustain",
+    "bytes": 52624
+  },
+  {
+    "kind": "checklist",
+    "file": "04-checklist.webp",
+    "alt": "A team LinkedIn scorecard tracking posts per rep per week, format mix, and engagement rate change versus a once-a-week baseline.",
+    "after_heading": "What This Means for B2B Revenue Teams",
+    "bytes": 40052
+  },
+  {
+    "kind": "analyser",
+    "file": "zz-analyser.webp",
+    "link": "https://socialsprint.co/profile-analyzer",
+    "alt": "LinkedIn profile score of 73 out of 100. Score your own profile free with the SocialSprint Profile Analyser.",
+    "after_heading": "__END__",
+    "bytes": 63758
+  }
+]

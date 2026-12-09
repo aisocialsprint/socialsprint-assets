@@ -1,0 +1,66 @@
+{
+  "slug": "linkedin-posting-frequency-2026-buffer-data",
+  "title": "LinkedIn posting frequency 2026: what 2M posts show",
+  "hero": {
+    "metaphor": "waffle",
+    "pct": 84,
+    "value": "84%",
+    "label": "more LinkedIn engagement: video vs. text",
+    "caption": "Buffer, 2M+ LinkedIn posts (2026)",
+    "alt": "LinkedIn video posts get 84% more engagement than text posts, per Buffer's analysis of over 2 million posts."
+  },
+  "visuals": [
+    {
+      "type": "big_stat",
+      "after_heading": "What Buffer's 2 Million Post Study Actually Found",
+      "meta": "Posting frequency lift",
+      "value": "3x",
+      "line": "More engagements per post at 11+ posts a week than posting just once a week",
+      "chips": ["+16,946 impr./post", "11+ posts/week", "vs. once a week"],
+      "source": "Source: Buffer, analysis of 2M+ LinkedIn posts (2026)",
+      "alt": "Accounts posting 11 or more times a week see nearly 3x the engagements per post of once-a-week posters, per Buffer."
+    },
+    {
+      "type": "bars",
+      "after_heading": "Format Beats Frequency: Carousels Lead by a Wide Margin",
+      "meta": "% more engagement than text posts",
+      "headline": "Carousels dominate LinkedIn engagement",
+      "rows": [
+        ["Images", 72],
+        ["Video", 84],
+        ["Carousels/docs", 278, "278% vs. video"]
+      ],
+      "max": 300,
+      "note": "Carousels beat images by 303% and text by nearly 600%",
+      "source": "Source: Buffer, analysis of 2M+ LinkedIn posts (2026)",
+      "alt": "Images get 72% more engagement than text, video 84% more, and carousel or document posts 278% more than video on LinkedIn."
+    },
+    {
+      "type": "framework",
+      "after_heading": "Building a Posting Cadence a Sales Team Can Actually Sustain",
+      "meta": "How to hit 2 to 5 posts a week",
+      "headline": "Four habits for a sustainable cadence",
+      "items": [
+        {"title": "Batch the thinking", "text": "30 minutes weekly to find 4 to 5 post angles."},
+        {"title": "Default to carousels", "text": "Data posts become carousels before text."},
+        {"title": "Track the format mix", "text": "A shared weekly scorecard, by rep."},
+        {"title": "Monday check-in", "text": "15 minutes to review what landed."}
+      ],
+      "source": "Source: SocialSprint, based on Buffer's 2026 posting data",
+      "alt": "Four habits for a sustainable LinkedIn posting cadence: batch thinking weekly, default to carousels, track the format mix, and run a short Monday check-in."
+    },
+    {
+      "type": "checklist",
+      "after_heading": "What This Means for B2B Revenue Teams",
+      "meta": "On the team scorecard",
+      "headline": "What to put on the team scorecard",
+      "items": [
+        ["Posts per rep, per week", "Target: 2 to 5"],
+        ["Format mix", "Carousels and documents over text"],
+        ["Engagement rate change", "Vs. the once-a-week baseline"]
+      ],
+      "cta": "More breakdowns like this: socialsprint.co/resources",
+      "alt": "A team LinkedIn scorecard tracking posts per rep per week, format mix, and engagement rate change versus a once-a-week baseline."
+    }
+  ]
+}
