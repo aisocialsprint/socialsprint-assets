@@ -1,0 +1,73 @@
+{
+  "slug": "ai-search-beats-social-media-b2b-buyers-2026",
+  "title": "AI search beats social media for B2B buyers: 2026 data",
+  "hero": {
+    "metaphor": "gauge",
+    "pct": 66,
+    "end_label": "B2B buyers",
+    "value": "66%",
+    "label": "now use AI to research vendors regularly",
+    "alt": "66% of B2B buyers now regularly use AI tools to research vendors. Source: Semrush."
+  },
+  "visuals": [
+    {
+      "type": "people",
+      "after_heading": "Why GenAI search overtook social media in B2B research",
+      "meta": "Who's buying now",
+      "headline": "63% of surveyed B2B buyers are Millennials or Gen Z",
+      "count": 6.3,
+      "in_label": "Millennials/Gen Z",
+      "out_label": "Other generations",
+      "source": "Source: Forrester, 2026 Buyer Insights: Social Media Preferences",
+      "alt": "63% of the B2B buyers Forrester surveyed are Millennials or Gen Z. Source: Forrester."
+    },
+    {
+      "type": "bars",
+      "after_heading": "Where LinkedIn actually sits, and why the ranking is easy to misread",
+      "meta": "Scale, not rank",
+      "headline": "Facebook's member base is 3x LinkedIn's",
+      "rows": [["Facebook members", 3, "3B"], ["LinkedIn members", 1, "1B"]],
+      "max": 3,
+      "note": "LinkedIn still ranks last of the four for buyer-cited meaningfulness",
+      "source": "Source: Forrester, 2026 Buyer Insights: Social Media Preferences",
+      "alt": "Facebook has roughly 3 billion members against LinkedIn's just over 1 billion, yet LinkedIn still ranks last of the four platforms for buyer-cited meaningfulness. Source: Forrester."
+    },
+    {
+      "type": "big_stat",
+      "after_heading": "AI search and traditional search are running in parallel, not replacing each other",
+      "meta": "Not either/or",
+      "value": "75%",
+      "line": "of B2B buyers still use Google or search engines too, even as AI use grows",
+      "chips": ["66% use AI regularly", "Zero-click research"],
+      "source": "Source: Semrush, How AI Shapes B2B Buying",
+      "alt": "75% of B2B buyers still use Google or other search engines as part of their vendor research, even though 66% also use AI regularly. Source: Semrush."
+    },
+    {
+      "type": "framework",
+      "after_heading": "What B2B marketing and sales teams should actually do about it",
+      "meta": "Four moves",
+      "headline": "Treat AI citation and LinkedIn as one job",
+      "items": [
+        {"title": "Write for citation", "text": "Direct answer, named source, short sections."},
+        {"title": "Focus LinkedIn right", "text": "A credible profile for the vetting moment."},
+        {"title": "Run a weekly AI check", "text": "15 minutes: ask what AI says about you."},
+        {"title": "Measure citations too", "text": "Track if AI tools find you credible."}
+      ],
+      "source": "Source: SocialSprint analysis",
+      "alt": "Four moves for B2B teams: write for AI citation, focus LinkedIn on the high-intent vetting moment, run a weekly AI check, and measure citations as well as reach."
+    },
+    {
+      "type": "checklist",
+      "after_heading": "The buying committee is checking more than one channel",
+      "meta": "Before the call",
+      "headline": "What to check before a buyer forms an opinion",
+      "items": [
+        ["Ask AI about your category", "What does ChatGPT or Perplexity say about you and your rivals?"],
+        ["Check the LinkedIn profile a buyer would see", "Would it hold up right after a confident AI answer?"],
+        ["Align marketing and sales proof points", "Same stats, same sources, in both places."]
+      ],
+      "cta": "More breakdowns like this: socialsprint.co/resources",
+      "alt": "A three-item checklist: check what AI search says about your category, check your LinkedIn profile's credibility, and align marketing and sales proof points."
+    }
+  ]
+}
