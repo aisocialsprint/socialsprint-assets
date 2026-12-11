@@ -1,0 +1,45 @@
+[
+  {
+    "kind": "hero",
+    "metaphor": "waffle",
+    "file": "hero.jpg",
+    "alt": "Forrester predicts AI agents will influence 75% of B2B purchase decisions by 2027. Source: Forrester.",
+    "bytes": 76478
+  },
+  {
+    "kind": "big_stat",
+    "file": "01-big_stat.webp",
+    "alt": "Forrester's October 2026 report forecasts AI agents will influence 75% of B2B purchase decisions by 2027.",
+    "after_heading": "What Forrester's forecast actually says",
+    "bytes": 31062
+  },
+  {
+    "kind": "quote",
+    "file": "02-quote.webp",
+    "alt": "Key idea: the seller's job is shifting from primary information source to validator of AI-driven research.",
+    "after_heading": "The seller's new job: validator, not primary source",
+    "bytes": 47596
+  },
+  {
+    "kind": "checklist",
+    "file": "03-checklist.webp",
+    "alt": "What a B2B buyer checks before trusting an AI agent's recommendation: personal profile activity, recent posts, and a credible human to validate with.",
+    "after_heading": "What this means for LinkedIn visibility and content",
+    "bytes": 53836
+  },
+  {
+    "kind": "framework",
+    "file": "04-framework.webp",
+    "alt": "Four moves for sales teams preparing for AI-influenced B2B buying: audit the AI view, name the checkpoint, keep LinkedIn current, open with validation.",
+    "after_heading": "What sales teams should do this quarter",
+    "bytes": 60598
+  },
+  {
+    "kind": "analyser",
+    "file": "zz-analyser.webp",
+    "link": "https://socialsprint.co/profile-analyzer",
+    "alt": "LinkedIn profile score of 73 out of 100. Score your own profile free with the SocialSprint Profile Analyser.",
+    "after_heading": "__END__",
+    "bytes": 63758
+  }
+]

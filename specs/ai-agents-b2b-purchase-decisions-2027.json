@@ -1,0 +1,60 @@
+{
+  "slug": "ai-agents-b2b-purchase-decisions-2027",
+  "title": "AI agents will influence 75% of B2B purchases by 2027",
+  "hero": {
+    "metaphor": "waffle",
+    "pct": 75,
+    "caption": "of B2B purchase decisions",
+    "value": "75%",
+    "label": "shaped by AI agents by 2027",
+    "alt": "Forrester predicts AI agents will influence 75% of B2B purchase decisions by 2027. Source: Forrester."
+  },
+  "visuals": [
+    {
+      "type": "big_stat",
+      "after_heading": "What Forrester's forecast actually says",
+      "meta": "Forrester, October 2026",
+      "value": "75%",
+      "line": "of B2B purchase decisions will be shaped by AI agents by 2027",
+      "chips": ["Research", "Shortlisting", "Validation"],
+      "source": "Source: Forrester, Predictions 2027: B2B Go-To-Market",
+      "alt": "Forrester's October 2026 report forecasts AI agents will influence 75% of B2B purchase decisions by 2027."
+    },
+    {
+      "type": "quote",
+      "after_heading": "The seller's new job: validator, not primary source",
+      "mode": "none",
+      "meta": "Key idea",
+      "text": "The AI agent does the first pass. The seller's job becomes confirming, correcting, or adding texture to what the AI already produced.",
+      "source": "Source: SocialSprint analysis of Forrester's 2027 forecast",
+      "alt": "Key idea: the seller's job is shifting from primary information source to validator of AI-driven research."
+    },
+    {
+      "type": "checklist",
+      "after_heading": "What this means for LinkedIn visibility and content",
+      "meta": "The validation surface",
+      "headline": "What a buyer checks before trusting the AI's shortlist",
+      "items": [
+        ["Personal profile activity", "63% more engagement than Company Pages (Metricool, 2026)"],
+        ["Recent, specific posts", "Evidence the AI's summary of you is accurate"],
+        ["A credible second opinion", "Someone available the moment a buyer wants to check the AI's pick"]
+      ],
+      "cta": "More breakdowns like this: socialsprint.co/resources",
+      "alt": "What a B2B buyer checks before trusting an AI agent's recommendation: personal profile activity, recent posts, and a credible human to validate with."
+    },
+    {
+      "type": "framework",
+      "after_heading": "What sales teams should do this quarter",
+      "meta": "Four moves",
+      "headline": "Four moves for AI-influenced buying",
+      "items": [
+        {"title": "Audit the AI view", "text": "Check what a buyer's AI agent would already know about your reps."},
+        {"title": "Name the checkpoint", "text": "Pair every AI-assisted workflow with a specific human validator."},
+        {"title": "Keep LinkedIn current", "text": "Treat recent, specific posts as part of the credibility stack."},
+        {"title": "Open with validation", "text": "Ask what the buyer's research found, not what your product does."}
+      ],
+      "source": "Source: SocialSprint analysis of Forrester's 2027 forecast",
+      "alt": "Four moves for sales teams preparing for AI-influenced B2B buying: audit the AI view, name the checkpoint, keep LinkedIn current, open with validation."
+    }
+  ]
+}
