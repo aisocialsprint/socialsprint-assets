@@ -1,0 +1,37 @@
+{
+ "slug": "b2b-teams-unify-inbound-outbound-prospecting",
+ "title": "Only 26% of B2B Teams Unify Inbound and Outbound",
+ "hero": {"metaphor": "split", "pct": 26, "value": "26%", "label": "of teams unify prospecting", "alt": "26% of B2B teams have fully unified inbound and outbound prospecting. Source: Sopro, State of Prospecting 2026."},
+ "visuals": [
+  {"type": "bars", "after_heading": "The data: why 74% of teams are still split",
+   "meta": "Sopro, State of Prospecting 2026", "headline": "B2B prospecting, by the numbers",
+   "rows": [["Always-on outbound", 89], ["Complements inbound", 80], ["Fully unified", 26, "Just 1 in 4"]],
+   "max": 100,
+   "source": "Source: Sopro, State of Prospecting 2026",
+   "alt": "89% of B2B leaders treat outbound as always-on, 80% say it complements inbound, but only 26% have fully unified the two. Source: Sopro."},
+  {"type": "big_stat", "after_heading": "Where the 41% integration gap actually shows up",
+   "meta": "Sopro, State of Prospecting 2026", "value": "41%",
+   "line": "of B2B teams say outreach data and tools aren't integrated across sales and marketing",
+   "source": "Source: Sopro, State of Prospecting 2026",
+   "alt": "41% of B2B teams say their outreach data and tools are not integrated across sales and marketing. Source: Sopro."},
+  {"type": "framework", "after_heading": "What unification actually looks like in practice",
+   "meta": "Three decisions", "headline": "What unification needs",
+   "items": [
+    {"title": "One definition", "text": "Agree what counts as a prospect already being worked."},
+    {"title": "One ownership rule", "text": "Decide in advance who owns a prospect both channels touched."},
+    {"title": "A weekly review", "text": "15 minutes, same two people, checking for overlap."}
+   ],
+   "source": "Source: SocialSprint analysis",
+   "alt": "Three decisions that unify inbound and outbound prospecting: one shared definition, one ownership rule, and a standing weekly review."},
+  {"type": "checklist", "after_heading": "How to start this week",
+   "meta": "This week", "headline": "Four steps to start unifying",
+   "items": [
+    ["Audit one week", "Pull outbound and inbound touches, look for overlap"],
+    ["Agree ownership", "One short meeting, sales and marketing leadership"],
+    ["Stand up a tracker", "A shared CRM view works, no new tool needed"],
+    ["Put the review on the calendar", "Weekly, same time, same two people"]
+   ],
+   "cta": "More breakdowns like this: socialsprint.co/resources",
+   "alt": "Four steps to start unifying inbound and outbound prospecting this week: audit, agree ownership, stand up a tracker, schedule a weekly review."}
+ ]
+}

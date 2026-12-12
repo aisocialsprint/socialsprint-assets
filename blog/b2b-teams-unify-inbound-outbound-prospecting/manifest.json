@@ -1,0 +1,45 @@
+[
+  {
+    "kind": "hero",
+    "metaphor": "split",
+    "file": "hero.jpg",
+    "alt": "26% of B2B teams have fully unified inbound and outbound prospecting. Source: Sopro, State of Prospecting 2026.",
+    "bytes": 51629
+  },
+  {
+    "kind": "bars",
+    "file": "01-bars.webp",
+    "alt": "89% of B2B leaders treat outbound as always-on, 80% say it complements inbound, but only 26% have fully unified the two. Source: Sopro.",
+    "after_heading": "The data: why 74% of teams are still split",
+    "bytes": 33252
+  },
+  {
+    "kind": "big_stat",
+    "file": "02-big_stat.webp",
+    "alt": "41% of B2B teams say their outreach data and tools are not integrated across sales and marketing. Source: Sopro.",
+    "after_heading": "Where the 41% integration gap actually shows up",
+    "bytes": 28666
+  },
+  {
+    "kind": "framework",
+    "file": "03-framework.webp",
+    "alt": "Three decisions that unify inbound and outbound prospecting: one shared definition, one ownership rule, and a standing weekly review.",
+    "after_heading": "What unification actually looks like in practice",
+    "bytes": 42870
+  },
+  {
+    "kind": "checklist",
+    "file": "04-checklist.webp",
+    "alt": "Four steps to start unifying inbound and outbound prospecting this week: audit, agree ownership, stand up a tracker, schedule a weekly review.",
+    "after_heading": "How to start this week",
+    "bytes": 48512
+  },
+  {
+    "kind": "analyser",
+    "file": "zz-analyser.webp",
+    "link": "https://socialsprint.co/profile-analyzer",
+    "alt": "LinkedIn profile score of 73 out of 100. Score your own profile free with the SocialSprint Profile Analyser.",
+    "after_heading": "__END__",
+    "bytes": 63758
+  }
+]
