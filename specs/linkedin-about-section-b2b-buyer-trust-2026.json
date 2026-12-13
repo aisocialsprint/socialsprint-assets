@@ -1,0 +1,58 @@
+{
+  "slug": "linkedin-about-section-b2b-buyer-trust-2026",
+  "title": "LinkedIn about section: what B2B buyers trust (2026)",
+  "hero": {
+    "metaphor": "compare",
+    "rows": [["Say expertise builds trust", 86], ["Actually trust sellers", 45]],
+    "value": "86%",
+    "label": "say expertise drives trust",
+    "alt": "86% of B2B buyers say expertise drives trust, but only 45% actually trust the sellers they meet. Source: LinkedIn, The Trust Advantage."
+  },
+  "visuals": [
+    {
+      "type": "bars",
+      "after_heading": "Why Most About Sections Lose Buyer Trust Before They Build It",
+      "meta": "B2B buyer trust",
+      "headline": "Expertise builds trust. Trust itself lags",
+      "rows": [["Say expertise builds trust", 86], ["Actually trust the sellers they meet", 45, "41-pt gap"]],
+      "max": 100,
+      "note": "Professional insight carries almost 2x the weight of personal details.",
+      "source": "Source: LinkedIn, The Trust Advantage",
+      "alt": "86% of B2B buyers say expertise drives trust, but only 45% trust the sellers they meet. Source: LinkedIn, The Trust Advantage."
+    },
+    {
+      "type": "big_stat",
+      "after_heading": "What to Lead With Instead",
+      "meta": "When buyers actually listen",
+      "value": "88%",
+      "line": "of seller engagement value lands during comparison and evaluation",
+      "chips": ["vs 57% early stage"],
+      "source": "Source: LinkedIn, The Trust Advantage",
+      "alt": "88% of B2B buyers value seller engagement most during vendor comparison and evaluation, versus 57% in the earliest stage. Source: LinkedIn, The Trust Advantage."
+    },
+    {
+      "type": "framework",
+      "after_heading": "A Simple Rewrite Test",
+      "meta": "Rewrite test",
+      "headline": "Does your opening pass?",
+      "items": [
+        {"title": "Cover the rest", "text": "Hide everything after sentence two"},
+        {"title": "Check for specifics", "text": "Can a buyer name who you help"},
+        {"title": "Rewrite if not", "text": "Swap biography for buyer and outcome"}
+      ],
+      "source": "Source: SocialSprint analysis",
+      "alt": "A three-step test for whether a LinkedIn About section opens with buyer-specific value instead of biography."
+    },
+    {
+      "type": "people",
+      "after_heading": "The Cost of Getting the Ratio Wrong",
+      "count": 7.5,
+      "meta": "Buyer preference",
+      "headline": "Would rather skip the conversation with you entirely",
+      "in_label": "Prefer no rep",
+      "out_label": "Will talk to a rep",
+      "source": "Source: LinkedIn, The Trust Advantage",
+      "alt": "75% of B2B buyers would rather complete a purchase without speaking to a sales rep. Source: LinkedIn, The Trust Advantage."
+    }
+  ]
+}
