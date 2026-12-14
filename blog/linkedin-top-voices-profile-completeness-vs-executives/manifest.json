@@ -1,0 +1,45 @@
+[
+  {
+    "kind": "hero",
+    "metaphor": "compare",
+    "file": "hero.jpg",
+    "alt": "LinkedIn Top Voices average 6.7 out of 10 on profile completeness versus 3.2 for studied executives, a 3.5 point gap. Source: ResumeCoach via Digital Information World.",
+    "bytes": 58424
+  },
+  {
+    "kind": "quote",
+    "file": "01-quote.webp",
+    "alt": "Quote from career coach Chelsea Jay: executives are not translating their expertise into searchable data on LinkedIn. Source: Digital Information World, July 2026.",
+    "after_heading": "What the study actually measured",
+    "bytes": 41038
+  },
+  {
+    "kind": "bars",
+    "file": "02-bars.webp",
+    "alt": "70% of executives left skills and certifications blank. 90% of Top Voices got top marks for skills, 70% for experience. Source: ResumeCoach via Digital Information World, July 2026.",
+    "after_heading": "The skills and certifications gap is the biggest single leak",
+    "bytes": 34322
+  },
+  {
+    "kind": "big_stat",
+    "file": "03-big_stat.webp",
+    "alt": "50% of the lowest-scoring executives in the study had a blank About section. Source: ResumeCoach via Digital Information World, July 2026.",
+    "after_heading": "An empty About section is a disproportionate cost",
+    "bytes": 29498
+  },
+  {
+    "kind": "checklist",
+    "file": "04-checklist.webp",
+    "alt": "A four item checklist for LinkedIn profile completeness: headline, About, skills and certifications, experience.",
+    "after_heading": "A completeness checklist for B2B revenue teams",
+    "bytes": 41566
+  },
+  {
+    "kind": "analyser",
+    "file": "zz-analyser.webp",
+    "link": "https://socialsprint.co/profile-analyzer",
+    "alt": "LinkedIn profile score of 73 out of 100. Score your own profile free with the SocialSprint Profile Analyser.",
+    "after_heading": "__END__",
+    "bytes": 63758
+  }
+]

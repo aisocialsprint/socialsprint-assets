@@ -1,0 +1,58 @@
+{
+ "slug": "linkedin-top-voices-profile-completeness-vs-executives",
+ "title": "Why LinkedIn Top Voices beat execs on profile completeness",
+ "hero": {
+  "metaphor": "compare",
+  "rows": [["Top Voices", 6.7], ["Executives", 3.2]],
+  "value": "3.5",
+  "label": "point profile completeness gap",
+  "alt": "LinkedIn Top Voices average 6.7 out of 10 on profile completeness versus 3.2 for studied executives, a 3.5 point gap. Source: ResumeCoach via Digital Information World."
+ },
+ "visuals": [
+  {
+   "type": "quote",
+   "after_heading": "What the study actually measured",
+   "mode": "person",
+   "name": "Chelsea Jay",
+   "role": "Career and leadership coach",
+   "text": "It is not that executives lack skills. They are simply not translating their expertise into searchable data on the platform.",
+   "meta": "On the completeness gap",
+   "source": "Source: Digital Information World, July 2026",
+   "alt": "Quote from career coach Chelsea Jay: executives are not translating their expertise into searchable data on LinkedIn. Source: Digital Information World, July 2026."
+  },
+  {
+   "type": "bars",
+   "after_heading": "The skills and certifications gap is the biggest single leak",
+   "meta": "Skills and experience sections",
+   "headline": "Execs skip skills, Top Voices do not",
+   "rows": [["Execs: skills blank", 70], ["Top Voices: skills top marks", 90], ["Top Voices: experience top marks", 70]],
+   "max": 100,
+   "source": "Source: ResumeCoach via Digital Information World, July 2026",
+   "alt": "70% of executives left skills and certifications blank. 90% of Top Voices got top marks for skills, 70% for experience. Source: ResumeCoach via Digital Information World, July 2026."
+  },
+  {
+   "type": "big_stat",
+   "after_heading": "An empty About section is a disproportionate cost",
+   "meta": "Lowest scorers",
+   "value": "50%",
+   "line": "of the lowest-scoring executives had a blank About section",
+   "chips": ["About section", "Below 3/10"],
+   "source": "Source: ResumeCoach via Digital Information World, July 2026",
+   "alt": "50% of the lowest-scoring executives in the study had a blank About section. Source: ResumeCoach via Digital Information World, July 2026."
+  },
+  {
+   "type": "checklist",
+   "after_heading": "A completeness checklist for B2B revenue teams",
+   "meta": "Quarterly 10 minute check",
+   "headline": "Seven sections, filled in",
+   "items": [
+    ["Headline", "States what you do and for whom"],
+    ["About", "Short first person paragraph, never blank"],
+    ["Skills and certifications", "The section executives skip most"],
+    ["Experience", "Each role has a real description"]
+   ],
+   "cta": "More breakdowns like this: socialsprint.co/resources",
+   "alt": "A four item checklist for LinkedIn profile completeness: headline, About, skills and certifications, experience."
+  }
+ ]
+}
