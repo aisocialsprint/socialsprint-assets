@@ -1,0 +1,71 @@
+{
+ "slug": "sales-leaders-dont-trust-ai-insights",
+ "title": "Why 66% of Sales Leaders Don't Trust AI Insights",
+ "hero": {
+  "metaphor": "compare",
+  "rows": [["Leaders who distrust AI insights", 66], ["Managers who coach AI verification", 23]],
+  "value": "66%",
+  "label": "distrust AI insights",
+  "alt": "66% of sales leaders distrust AI-generated insights, but only 23% of managers coach reps to verify them. Source: Gartner and HubSpot."
+ },
+ "visuals": [
+  {
+   "type": "people",
+   "after_heading": "The trust gap, by the numbers",
+   "count": 6.6,
+   "meta": "Gartner, 2026",
+   "headline": "Most sales leaders don't trust AI insights",
+   "in_label": "Distrust",
+   "out_label": "Trust it",
+   "source": "Source: Gartner, seller trust in AI research",
+   "alt": "66% of sales leaders report low trust in AI-generated insights within their organisations. Source: Gartner."
+  },
+  {
+   "type": "checklist",
+   "after_heading": "Where the distrust actually bites",
+   "meta": "Where it bites",
+   "headline": "Three places unverified AI numbers do damage",
+   "items": [
+    ["Forecast calls", "Check if a deal score is built on this account's real history"],
+    ["Buyer-facing claims", "Verify any AI-drafted stat before it reaches the buyer"],
+    ["Pipeline reviews", "Confirm an 'at risk' label against what the rep sees first-hand"]
+   ],
+   "cta": "More breakdowns like this: socialsprint.co/resources",
+   "alt": "Three places where unverified AI insights cause the most damage: forecasts, buyer-facing claims and pipeline reviews."
+  },
+  {
+   "type": "bars",
+   "after_heading": "Why managers aren't coaching the fix",
+   "meta": "HubSpot, 2026",
+   "headline": "What managers actually coach reps on",
+   "rows": [["Verify AI accuracy", 23], ["When to use AI", 30], ["Draft then add POV", 29], ["Personalise from insight", 21]],
+   "max": 100,
+   "source": "Source: HubSpot, 2026 State of Sales Report",
+   "alt": "Only 23% of sales managers coach reps to verify AI accuracy, versus 30% who coach on when to use AI at all. Source: HubSpot."
+  },
+  {
+   "type": "big_stat",
+   "after_heading": "What proprietary data changes",
+   "meta": "The real lever",
+   "value": "60%",
+   "line": "less trust in AI output once sellers doubt the data behind it",
+   "chips": ["Gartner", "Data quality", "AI trust", "Sales insights"],
+   "source": "Source: Gartner analysis on seller trust in AI",
+   "alt": "Trust in AI-generated insights falls by roughly 60% once sellers doubt the accuracy of the underlying data. Source: Gartner."
+  },
+  {
+   "type": "framework",
+   "after_heading": "Building a verification habit, without more tools",
+   "meta": "The fix",
+   "headline": "Four steps to build the habit",
+   "items": [
+    {"title": "Ask where it came from", "text": "Before a rep repeats an AI stat, ask what data built it."},
+    {"title": "Name the two risks", "text": "Thin data and blind trust are both already on most teams."},
+    {"title": "Run a weekly spot-check", "text": "15 minutes on 3 AI-flagged deals from the past week."},
+    {"title": "Question every claim", "text": "Make 'where did this come from' routine in deal reviews."}
+   ],
+   "source": "Source: SocialSprint analysis of Gartner and HubSpot, 2026",
+   "alt": "Four steps sales managers can take to build an AI-verification habit without buying new tools."
+  }
+ ]
+}

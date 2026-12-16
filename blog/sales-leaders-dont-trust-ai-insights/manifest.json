@@ -1,0 +1,52 @@
+[
+  {
+    "kind": "hero",
+    "metaphor": "compare",
+    "file": "hero.jpg",
+    "alt": "66% of sales leaders distrust AI-generated insights, but only 23% of managers coach reps to verify them. Source: Gartner and HubSpot.",
+    "bytes": 58987
+  },
+  {
+    "kind": "people",
+    "file": "01-people.webp",
+    "alt": "66% of sales leaders report low trust in AI-generated insights within their organisations. Source: Gartner.",
+    "after_heading": "The trust gap, by the numbers",
+    "bytes": 33828
+  },
+  {
+    "kind": "checklist",
+    "file": "02-checklist.webp",
+    "alt": "Three places where unverified AI insights cause the most damage: forecasts, buyer-facing claims and pipeline reviews.",
+    "after_heading": "Where the distrust actually bites",
+    "bytes": 47004
+  },
+  {
+    "kind": "bars",
+    "file": "03-bars.webp",
+    "alt": "Only 23% of sales managers coach reps to verify AI accuracy, versus 30% who coach on when to use AI at all. Source: HubSpot.",
+    "after_heading": "Why managers aren't coaching the fix",
+    "bytes": 35648
+  },
+  {
+    "kind": "big_stat",
+    "file": "04-big_stat.webp",
+    "alt": "Trust in AI-generated insights falls by roughly 60% once sellers doubt the accuracy of the underlying data. Source: Gartner.",
+    "after_heading": "What proprietary data changes",
+    "bytes": 30122
+  },
+  {
+    "kind": "framework",
+    "file": "05-framework.webp",
+    "alt": "Four steps sales managers can take to build an AI-verification habit without buying new tools.",
+    "after_heading": "Building a verification habit, without more tools",
+    "bytes": 54882
+  },
+  {
+    "kind": "analyser",
+    "file": "zz-analyser.webp",
+    "link": "https://socialsprint.co/profile-analyzer",
+    "alt": "LinkedIn profile score of 73 out of 100. Score your own profile free with the SocialSprint Profile Analyser.",
+    "after_heading": "__END__",
+    "bytes": 63758
+  }
+]
