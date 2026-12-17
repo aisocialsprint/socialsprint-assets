@@ -1,0 +1,58 @@
+{
+ "slug": "linkedin-job-change-alerts-buying-signal-system",
+ "title": "Turn LinkedIn Job-Change Alerts Into a Buying-Signal System",
+ "hero": {
+  "metaphor": "compare",
+  "rows": [["200 or fewer staff", 8], ["10,001+ staff", 40]],
+  "value": "40%",
+  "label": "of giant firms had a trigger event",
+  "alt": "40% of companies with 10,001+ employees had a trigger event in a quarter, against 8% of companies with 200 or fewer employees. Source: Salesmotion, 2026."
+ },
+ "visuals": [
+  {
+   "type": "bars",
+   "after_heading": "What Changed in Sales Navigator's Alerts",
+   "meta": "Sales Navigator, Sept 2026 update",
+   "headline": "Weekly digest alert types nearly doubled",
+   "rows": [["Before the update", 13, "13 types"], ["After the update", 22, "22 types"]],
+   "max": 25,
+   "unit": "",
+   "note": "Alerts tied to an open CRM opportunity now rank first",
+   "source": "Source: LinkedIn Help, Sales Navigator Alerts, 2026",
+   "alt": "LinkedIn's September 2026 update expanded the weekly Sales Navigator alert digest from 13 to 22 alert types. Source: LinkedIn Help, 2026."
+  },
+  {
+   "type": "big_stat",
+   "after_heading": "Why Job Changes Are the Strongest Signal, and Why They Decay Fast",
+   "meta": "Trigger-event timing",
+   "value": "10.5",
+   "line": "days: the median gap between two trigger events at the same company",
+   "chips": ["Job change", "Funding round", "M&A"],
+   "source": "Source: Salesmotion, 2026 B2B Buying Signals Benchmark",
+   "alt": "The median gap between two trigger events at the same company is 10.5 days. Source: Salesmotion, 2026."
+  },
+  {
+   "type": "framework",
+   "after_heading": "A Weekly Buying-Signal Review Any Team Can Run",
+   "meta": "The weekly review",
+   "headline": "A 4-step alert review, run weekly",
+   "items": [
+    {"title": "Sort by speed", "text": "Job changes: same day. Funding and M&A: within the week."},
+    {"title": "Assign ownership", "text": "One named rep per target account, set before the alert fires."},
+    {"title": "15-min triage", "text": "Same day, same format: review what was actioned and what wasn't."},
+    {"title": "Log the outcome", "text": "Trigger type, response time, and whether it got a reply."}
+   ],
+   "source": "Source: SocialSprint's weekly review framework",
+   "alt": "A four-step weekly system for reviewing LinkedIn buying-signal alerts: sort by speed, assign ownership, run a 15-minute triage, and log the outcome."
+  },
+  {
+   "type": "quote",
+   "after_heading": "What This Means for B2B Revenue Teams",
+   "mode": "none",
+   "meta": "Key idea",
+   "text": "A smarter alert feed still depends on a team deciding, in advance, who owns it and how fast it moves.",
+   "source": "",
+   "alt": "Key idea: a smarter alert feed still depends on a team deciding in advance who owns it and how fast it moves."
+  }
+ ]
+}

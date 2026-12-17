@@ -1,0 +1,45 @@
+[
+  {
+    "kind": "hero",
+    "metaphor": "compare",
+    "file": "hero.jpg",
+    "alt": "40% of companies with 10,001+ employees had a trigger event in a quarter, against 8% of companies with 200 or fewer employees. Source: Salesmotion, 2026.",
+    "bytes": 62063
+  },
+  {
+    "kind": "bars",
+    "file": "01-bars.webp",
+    "alt": "LinkedIn's September 2026 update expanded the weekly Sales Navigator alert digest from 13 to 22 alert types. Source: LinkedIn Help, 2026.",
+    "after_heading": "What Changed in Sales Navigator's Alerts",
+    "bytes": 38564
+  },
+  {
+    "kind": "big_stat",
+    "file": "02-big_stat.webp",
+    "alt": "The median gap between two trigger events at the same company is 10.5 days. Source: Salesmotion, 2026.",
+    "after_heading": "Why Job Changes Are the Strongest Signal, and Why They Decay Fast",
+    "bytes": 29930
+  },
+  {
+    "kind": "framework",
+    "file": "03-framework.webp",
+    "alt": "A four-step weekly system for reviewing LinkedIn buying-signal alerts: sort by speed, assign ownership, run a 15-minute triage, and log the outcome.",
+    "after_heading": "A Weekly Buying-Signal Review Any Team Can Run",
+    "bytes": 55972
+  },
+  {
+    "kind": "quote",
+    "file": "04-quote.webp",
+    "alt": "Key idea: a smarter alert feed still depends on a team deciding in advance who owns it and how fast it moves.",
+    "after_heading": "What This Means for B2B Revenue Teams",
+    "bytes": 34746
+  },
+  {
+    "kind": "analyser",
+    "file": "zz-analyser.webp",
+    "link": "https://socialsprint.co/profile-analyzer",
+    "alt": "LinkedIn profile score of 73 out of 100. Score your own profile free with the SocialSprint Profile Analyser.",
+    "after_heading": "__END__",
+    "bytes": 63758
+  }
+]
