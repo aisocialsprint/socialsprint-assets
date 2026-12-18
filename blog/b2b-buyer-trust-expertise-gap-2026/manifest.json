@@ -1,0 +1,45 @@
+[
+  {
+    "kind": "hero",
+    "metaphor": "compare",
+    "file": "hero.jpg",
+    "alt": "86% of B2B buyers say expertise drives trust, but only 45% describe the sellers they meet as trustworthy. Source: LinkedIn-Ipsos, The Trust Advantage, 2026.",
+    "bytes": 61176
+  },
+  {
+    "kind": "big_stat",
+    "file": "01-big_stat.webp",
+    "alt": "94% of B2B buyers use AI at some stage of the buying process, often to challenge a seller's claims. Source: LinkedIn-Ipsos, The Trust Advantage, 2026.",
+    "after_heading": "AI has turned buyers into fact-checkers",
+    "bytes": 36608
+  },
+  {
+    "kind": "bars",
+    "file": "02-bars.webp",
+    "alt": "73% of quota-exceeding sellers re-rank target accounts monthly, versus 10% of underperforming sellers. Source: LinkedIn-Ipsos, The Trust Advantage, 2026.",
+    "after_heading": "What quota-exceeding sellers do differently",
+    "bytes": 30632
+  },
+  {
+    "kind": "quote",
+    "file": "03-quote.webp",
+    "alt": "Ipsos: \"There's a massive trust gap in B2B sales right now.\" From The Trust Advantage report, 2026.",
+    "after_heading": "Why this is a LinkedIn problem, not just a sales-process problem",
+    "bytes": 23294
+  },
+  {
+    "kind": "framework",
+    "file": "04-framework.webp",
+    "alt": "Four habits that separate quota-exceeding sellers from the rest: weekly re-ranking, early multithreading, evidence-based engagement and fast signal response. Source: LinkedIn-Ipsos, The Trust Advantage, 2026.",
+    "after_heading": "A simple weekly system to close the gap",
+    "bytes": 57602
+  },
+  {
+    "kind": "analyser",
+    "file": "zz-analyser.webp",
+    "link": "https://socialsprint.co/profile-analyzer",
+    "alt": "LinkedIn profile score of 73 out of 100. Score your own profile free with the SocialSprint Profile Analyser.",
+    "after_heading": "__END__",
+    "bytes": 63758
+  }
+]
