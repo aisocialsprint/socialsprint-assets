@@ -1,0 +1,45 @@
+[
+  {
+    "kind": "hero",
+    "metaphor": "waffle",
+    "file": "hero.jpg",
+    "alt": "Organisations using skills-based search are 12% more likely to make a high-quality hire. Source: LinkedIn Skills Signal Report 2025.",
+    "bytes": 64776
+  },
+  {
+    "kind": "big_stat",
+    "file": "01-big_stat.webp",
+    "alt": "LinkedIn Recruiter users search by skills about five times more often than by degree. Source: LinkedIn Future of Recruiting, via Tech.co.",
+    "after_heading": "What LinkedIn skills actually do for your profile",
+    "bytes": 32378
+  },
+  {
+    "kind": "bars",
+    "file": "02-bars.webp",
+    "alt": "Recruiters in Costa Rica filter by skills alone in 23% of searches, versus 7% in the Netherlands. Source: LinkedIn Skills Signal Report 2025.",
+    "after_heading": "Why most sales profiles under-use skills",
+    "bytes": 35766
+  },
+  {
+    "kind": "quote",
+    "file": "03-quote.webp",
+    "alt": "Key idea: endorsements carry more weight when they come from people who have directly seen the relevant work.",
+    "after_heading": "Endorsements: what counts and what does not",
+    "bytes": 45860
+  },
+  {
+    "kind": "framework",
+    "file": "04-framework.webp",
+    "alt": "A four-step quarterly system for keeping a LinkedIn skills section current and specific.",
+    "after_heading": "A simple system to fix your skills section",
+    "bytes": 51054
+  },
+  {
+    "kind": "analyser",
+    "file": "zz-analyser.webp",
+    "link": "https://socialsprint.co/profile-analyzer",
+    "alt": "LinkedIn profile score of 73 out of 100. Score your own profile free with the SocialSprint Profile Analyser.",
+    "after_heading": "__END__",
+    "bytes": 63758
+  }
+]

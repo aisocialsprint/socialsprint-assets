@@ -1,0 +1,58 @@
+{
+  "slug": "linkedin-skills-endorsements-2026",
+  "title": "Do LinkedIn skills and endorsements still matter in 2026?",
+  "hero": {
+    "metaphor": "waffle",
+    "pct": 12,
+    "caption": "better hires",
+    "value": "12%",
+    "label": "more likely to hire well",
+    "alt": "Organisations using skills-based search are 12% more likely to make a high-quality hire. Source: LinkedIn Skills Signal Report 2025."
+  },
+  "visuals": [
+    {
+      "type": "big_stat",
+      "after_heading": "What LinkedIn skills actually do for your profile",
+      "meta": "LinkedIn recruiter search",
+      "value": "5x",
+      "line": "LinkedIn Recruiter users now search profiles by skills about five times more often than by degree.",
+      "chips": ["Skills filter use up 25% since 2019"],
+      "source": "Source: LinkedIn Future of Recruiting, via Tech.co",
+      "alt": "LinkedIn Recruiter users search by skills about five times more often than by degree. Source: LinkedIn Future of Recruiting, via Tech.co."
+    },
+    {
+      "type": "bars",
+      "after_heading": "Why most sales profiles under-use skills",
+      "meta": "Recruiter search behaviour",
+      "headline": "Skills-only search varies sharply by country",
+      "rows": [["Costa Rica", 23], ["Netherlands", 7]],
+      "max": 25,
+      "note": "UK and US buyer search behaviour sits between these extremes.",
+      "source": "Source: LinkedIn Skills Signal Report 2025",
+      "alt": "Recruiters in Costa Rica filter by skills alone in 23% of searches, versus 7% in the Netherlands. Source: LinkedIn Skills Signal Report 2025."
+    },
+    {
+      "type": "quote",
+      "after_heading": "Endorsements: what counts and what does not",
+      "mode": "none",
+      "meta": "Key idea",
+      "text": "An endorsement from someone who has actually seen the work carries more weight than a reciprocal click from someone who has not.",
+      "source": "Source: SocialSprint",
+      "alt": "Key idea: endorsements carry more weight when they come from people who have directly seen the relevant work."
+    },
+    {
+      "type": "framework",
+      "after_heading": "A simple system to fix your skills section",
+      "meta": "Quarterly skills review",
+      "headline": "Fix your skills section in four moves",
+      "items": [
+        {"title": "Prune outdated", "text": "Remove skills that no longer reflect what you sell."},
+        {"title": "Buyer language", "text": "Swap generic terms for specific methods and verticals."},
+        {"title": "Reorder top 3", "text": "Pin the three skills you most want to be found for."},
+        {"title": "Ask specifically", "text": "Request two or three endorsements, naming the skill."}
+      ],
+      "source": "Source: SocialSprint",
+      "alt": "A four-step quarterly system for keeping a LinkedIn skills section current and specific."
+    }
+  ]
+}
