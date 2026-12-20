@@ -1,0 +1,60 @@
+{
+ "slug": "b2b-buying-committee-size-2026",
+ "title": "B2B buying committee size hits 14 in 2026: what changed",
+ "hero": {
+  "metaphor": "split",
+  "pct": 53,
+  "value": "53%",
+  "label": "of deals involve procurement",
+  "alt": "53% of B2B buying cycles now formally involve procurement. Source: Forrester, State of Business Buying 2026."
+ },
+ "visuals": [
+  {
+   "type": "bars",
+   "after_heading": "The New Buying Committee: 13 Internal, 9 External",
+   "meta": "Forrester, State of Business Buying 2026",
+   "headline": "22 people can now touch one B2B deal",
+   "rows": [["Internal stakeholders", 13, "13"], ["External influencers", 9, "9"]],
+   "max": 16,
+   "source": "Source: Forrester, State of Business Buying 2026",
+   "alt": "B2B purchase decisions average 13 internal stakeholders and 9 external influencers, 22 people total. Source: Forrester, State of Business Buying 2026."
+  },
+  {
+   "type": "big_stat",
+   "after_heading": "GenAI Features Nearly Double the Buying Group",
+   "meta": "AI features, bigger buying group",
+   "value": "2x",
+   "line": "AI-inclusive deals average a 14-person buying group. Deals without AI features average 7.",
+   "chips": ["14 with AI", "7 without AI"],
+   "source": "Source: Forrester, State of Business Buying 2026",
+   "alt": "Deals involving generative AI features average 14 buying-group members, nearly double the 7 for deals without AI. Source: Forrester, State of Business Buying 2026."
+  },
+  {
+   "type": "checklist",
+   "after_heading": "Why Pipeline Reviews Need a Committee-Size Column",
+   "meta": "Add this to pipeline reviews",
+   "headline": "A committee-size column for every deal",
+   "items": [
+    ["Stage", "What step the deal is at right now"],
+    ["Committee size", "Rough stakeholder count by function, set at qualification"],
+    ["Expected timeline", "42 days at 4 people, up to 167 at 14, per committee size"]
+   ],
+   "cta": "More breakdowns like this: socialsprint.co/resources",
+   "alt": "A pipeline review checklist adding committee size and an expected timeline alongside deal stage, based on Visionary Marketing's 42-to-167-day decision time range."
+  },
+  {
+   "type": "framework",
+   "after_heading": "A System for Selling to a 14-Person Committee",
+   "meta": "A system, not a one-off",
+   "headline": "Selling to a 14-person committee",
+   "items": [
+    {"title": "Map the committee", "text": "Identify stakeholders by function before procurement gets involved."},
+    {"title": "Assign content owners", "text": "One voice per function: technical, commercial, end-user."},
+    {"title": "Size-adjust timelines", "text": "Judge cycle length against committee size, not one flat benchmark."},
+    {"title": "Review coverage weekly", "text": "Check which stakeholder functions still haven't seen relevant content."}
+   ],
+   "source": "Source: Forrester, State of Business Buying 2026; Visionary Marketing, 2026",
+   "alt": "A four-step system: map the committee, assign content owners by function, size-adjust timelines, and review coverage weekly."
+  }
+ ]
+}

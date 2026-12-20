@@ -1,0 +1,45 @@
+[
+  {
+    "kind": "hero",
+    "metaphor": "split",
+    "file": "hero.jpg",
+    "alt": "53% of B2B buying cycles now formally involve procurement. Source: Forrester, State of Business Buying 2026.",
+    "bytes": 54573
+  },
+  {
+    "kind": "bars",
+    "file": "01-bars.webp",
+    "alt": "B2B purchase decisions average 13 internal stakeholders and 9 external influencers, 22 people total. Source: Forrester, State of Business Buying 2026.",
+    "after_heading": "The New Buying Committee: 13 Internal, 9 External",
+    "bytes": 30866
+  },
+  {
+    "kind": "big_stat",
+    "file": "02-big_stat.webp",
+    "alt": "Deals involving generative AI features average 14 buying-group members, nearly double the 7 for deals without AI. Source: Forrester, State of Business Buying 2026.",
+    "after_heading": "GenAI Features Nearly Double the Buying Group",
+    "bytes": 31000
+  },
+  {
+    "kind": "checklist",
+    "file": "03-checklist.webp",
+    "alt": "A pipeline review checklist adding committee size and an expected timeline alongside deal stage, based on Visionary Marketing's 42-to-167-day decision time range.",
+    "after_heading": "Why Pipeline Reviews Need a Committee-Size Column",
+    "bytes": 43488
+  },
+  {
+    "kind": "framework",
+    "file": "04-framework.webp",
+    "alt": "A four-step system: map the committee, assign content owners by function, size-adjust timelines, and review coverage weekly.",
+    "after_heading": "A System for Selling to a 14-Person Committee",
+    "bytes": 65564
+  },
+  {
+    "kind": "analyser",
+    "file": "zz-analyser.webp",
+    "link": "https://socialsprint.co/profile-analyzer",
+    "alt": "LinkedIn profile score of 73 out of 100. Score your own profile free with the SocialSprint Profile Analyser.",
+    "after_heading": "__END__",
+    "bytes": 63758
+  }
+]
