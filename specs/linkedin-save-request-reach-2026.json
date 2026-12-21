@@ -1,0 +1,71 @@
+{
+  "slug": "linkedin-save-request-reach-2026",
+  "title": "LinkedIn saves in 2026: the ask nobody makes",
+  "hero": {
+    "metaphor": "compare",
+    "rows": [["Typical post", 1], ["Asks for a save", 1.72]],
+    "value": "1.72",
+    "label": "times the save rate, if you ask",
+    "alt": "Posts that explicitly ask readers to save them get 1.72 times the save rate of a typical post. Source: Richard van der Blom's Algorithm Insights Report 2026 (November update), via Pettauer.net's analysis."
+  },
+  "visuals": [
+    {
+      "type": "big_stat",
+      "after_heading": "What the November 2026 report found",
+      "meta": "The ask effect",
+      "value": "1.72",
+      "line": "times the save rate when a post asks readers to save it",
+      "chips": ["1.16x reach too", "Under 2% of posts ask"],
+      "source": "Source: Richard van der Blom's Algorithm Insights Report 2026 (November update), via Pettauer.net's analysis",
+      "alt": "Posts that ask readers to save them get 1.72 times the save rate and 1.16 times the reach of a typical post, yet fewer than 2% of posts ask. Source: Richard van der Blom's Algorithm Insights Report 2026, via Pettauer.net."
+    },
+    {
+      "type": "checklist",
+      "after_heading": "Why so few B2B sellers ask for the save",
+      "meta": "The gap",
+      "headline": "Three habits keep the save rate low",
+      "items": [
+        ["Written to be liked, not kept", "A reaction post gets scrolled past, not bookmarked"],
+        ["The ask feels awkward", "Sellers skip it even though the report treats it as a standard lever"],
+        ["Nobody is measuring it", "Save counts are new to analytics, so few teams track them"]
+      ],
+      "cta": "More breakdowns like this: socialsprint.co/resources",
+      "alt": "Three reasons so few LinkedIn posts ask readers to save them: written to be liked not kept, the ask feels awkward, and nobody measures save rate. Source: SocialSprint analysis of the November 2026 Algorithm Insights Report."
+    },
+    {
+      "type": "framework",
+      "after_heading": "Turning \"save this\" into a team-level content system",
+      "meta": "The system",
+      "headline": "Three moves for a revenue team",
+      "items": [
+        {"title": "Build reference content", "text": "Checklists and benchmarks, the kind of post worth finding again"},
+        {"title": "Say it out loud", "text": "Add a line telling readers to save it for later"},
+        {"title": "Review save rate monthly", "text": "Track it next to reach and comments in the usual review"}
+      ],
+      "source": "Source: SocialSprint analysis of Richard van der Blom's Algorithm Insights Report 2026",
+      "alt": "A three-step system for B2B teams to earn more LinkedIn saves: build reference content, ask for the save, and review save rate monthly."
+    },
+    {
+      "type": "bars",
+      "after_heading": "Why detail still beats AI shortcuts for save-worthy content",
+      "meta": "Detail vs shortcuts",
+      "headline": "Reach change vs a creator's average",
+      "rows": [["No concrete detail", 28], ["AI-assisted post", 10], ["Detail plus experience", 14]],
+      "max": 35,
+      "note": "First two rows are reach below average; the third is reach above average",
+      "source": "Source: Richard van der Blom's Algorithm Insights Report 2026, via Pettauer.net's analysis",
+      "alt": "Posts without concrete detail reach 28% below a creator's average, AI-assisted posts reach 10% below, while posts with detail and lived experience reach 14% above. Source: Richard van der Blom's Algorithm Insights Report 2026, via Pettauer.net."
+    },
+    {
+      "type": "people",
+      "after_heading": "Timing and frequency still shape how far a save-worthy post travels",
+      "count": 8.5,
+      "meta": "Early window",
+      "headline": "Of a post's total reach lands in the first 120 minutes",
+      "in_label": "Within 120 min",
+      "out_label": "After 120 min",
+      "source": "Source: Richard van der Blom's Algorithm Insights Report 2026, via Pettauer.net's analysis",
+      "alt": "About 85% of a LinkedIn post's total reach arrives within the first 120 minutes, per Richard van der Blom's Algorithm Insights Report 2026, analysed by Pettauer.net."
+    }
+  ]
+}
