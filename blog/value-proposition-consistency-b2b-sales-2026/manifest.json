@@ -1,0 +1,45 @@
+[
+  {
+    "kind": "hero",
+    "metaphor": "split",
+    "file": "hero.jpg",
+    "alt": "74% of chief sales officers say buyers receive inconsistent value propositions across commercial touchpoints. Source: Gartner, December 2026.",
+    "bytes": 51260
+  },
+  {
+    "kind": "bars",
+    "file": "01-bars.webp",
+    "alt": "74% of CSOs say buyers get inconsistent value propositions across commercial touchpoints, and 62% report conflicting priorities across sales, marketing and customer success. Source: Gartner, December 2026.",
+    "after_heading": "What Gartner's survey actually found",
+    "bytes": 27396
+  },
+  {
+    "kind": "checklist",
+    "file": "02-checklist.webp",
+    "alt": "Value messaging commonly splits across four touchpoints: website versus seller, deck versus case study, account executive versus customer success, and company page versus a rep's own LinkedIn posts.",
+    "after_heading": "Where the mixed messages actually come from",
+    "bytes": 50268
+  },
+  {
+    "kind": "big_stat",
+    "file": "03-big_stat.webp",
+    "alt": "Organisations with strong cross-functional alignment on their value proposition are 2.2 times more likely to report strong pipeline performance. Source: Demand Gen Report, December 2026.",
+    "after_heading": "The pipeline cost of getting it wrong",
+    "bytes": 32218
+  },
+  {
+    "kind": "framework",
+    "file": "04-framework.webp",
+    "alt": "A four-step system for value proposition alignment: write it down, assign an owner, review it monthly, and audit rep LinkedIn content against the same one-pager.",
+    "after_heading": "A simple system for keeping the story straight",
+    "bytes": 46556
+  },
+  {
+    "kind": "analyser",
+    "file": "zz-analyser.webp",
+    "link": "https://socialsprint.co/profile-analyzer",
+    "alt": "LinkedIn profile score of 73 out of 100. Score your own profile free with the SocialSprint Profile Analyser.",
+    "after_heading": "__END__",
+    "bytes": 63758
+  }
+]

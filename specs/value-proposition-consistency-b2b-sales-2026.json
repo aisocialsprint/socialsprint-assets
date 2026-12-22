@@ -1,0 +1,64 @@
+{
+  "slug": "value-proposition-consistency-b2b-sales-2026",
+  "title": "74% of CSOs say buyers get mixed value messages",
+  "hero": {
+    "metaphor": "split",
+    "pct": 74,
+    "value": "74%",
+    "label": "of CSOs say messages clash",
+    "alt": "74% of chief sales officers say buyers receive inconsistent value propositions across commercial touchpoints. Source: Gartner, December 2026."
+  },
+  "visuals": [
+    {
+      "type": "bars",
+      "after_heading": "What Gartner's survey actually found",
+      "meta": "Gartner, Dec 2026",
+      "headline": "Two numbers behind the mismatch",
+      "rows": [
+        ["Say messages are inconsistent", 74],
+        ["Report conflicting priorities", 62]
+      ],
+      "max": 100,
+      "source": "Source: Gartner, December 2026",
+      "alt": "74% of CSOs say buyers get inconsistent value propositions across commercial touchpoints, and 62% report conflicting priorities across sales, marketing and customer success. Source: Gartner, December 2026."
+    },
+    {
+      "type": "checklist",
+      "after_heading": "Where the mixed messages actually come from",
+      "meta": "Common sources",
+      "headline": "Four places the story splits",
+      "items": [
+        ["Website vs seller", "Positioning updates lag the live talk track"],
+        ["Deck vs case study", "Old wins get reused after the story changes"],
+        ["AE vs customer success", "Handoff loses what was actually promised"],
+        ["Company page vs rep LinkedIn", "Personal posts drift from the official line"]
+      ],
+      "cta": "More breakdowns like this: socialsprint.co/resources",
+      "alt": "Value messaging commonly splits across four touchpoints: website versus seller, deck versus case study, account executive versus customer success, and company page versus a rep's own LinkedIn posts."
+    },
+    {
+      "type": "big_stat",
+      "after_heading": "The pipeline cost of getting it wrong",
+      "meta": "Pipeline impact",
+      "value": "2.2x",
+      "line": "more likely to report strong pipeline performance when value messaging is aligned",
+      "chips": ["Gartner data", "Dec 2026", "Cross-functional"],
+      "source": "Source: Demand Gen Report, December 2026",
+      "alt": "Organisations with strong cross-functional alignment on their value proposition are 2.2 times more likely to report strong pipeline performance. Source: Demand Gen Report, December 2026."
+    },
+    {
+      "type": "framework",
+      "after_heading": "A simple system for keeping the story straight",
+      "meta": "The fix",
+      "headline": "A 4-step alignment system",
+      "items": [
+        {"title": "Write it down", "text": "One shared doc with 2-3 outcomes and proof"},
+        {"title": "Assign an owner", "text": "One person updates it when positioning shifts"},
+        {"title": "Review monthly", "text": "30 minutes: sales, marketing, CS together"},
+        {"title": "Audit LinkedIn too", "text": "Check rep posts against the same one-pager"}
+      ],
+      "source": "Source: SocialSprint analysis",
+      "alt": "A four-step system for value proposition alignment: write it down, assign an owner, review it monthly, and audit rep LinkedIn content against the same one-pager."
+    }
+  ]
+}
