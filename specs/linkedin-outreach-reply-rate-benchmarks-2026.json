@@ -1,0 +1,67 @@
+{
+  "slug": "linkedin-outreach-reply-rate-benchmarks-2026",
+  "title": "LinkedIn outreach reply rates: the 2026 benchmark data",
+  "hero": {
+    "metaphor": "compare",
+    "rows": [["Accepted", 28.5], ["Replied", 10.4]],
+    "value": "10.4%",
+    "label": "message reply rate in 2026",
+    "alt": "LinkedIn connection acceptance sits at 28.5% and message reply rate at 10.4%. Source: Expandi, State of LinkedIn Outreach H2 2026."
+  },
+  "visuals": [
+    {
+      "type": "bars",
+      "after_heading": "Your industry and company size change the number more than your message does",
+      "meta": "Message reply rate by industry",
+      "headline": "Your industry moves the number most",
+      "rows": [["Staffing & Recruiting", 18.9], ["Computer Software", 8.8], ["Apparel & Fashion", 7.1]],
+      "max": 20,
+      "source": "Source: Expandi, LinkedIn Outreach Benchmarks 2026",
+      "alt": "Message reply rate by industry: Staffing and Recruiting 18.9%, Computer Software 8.8%, Apparel and Fashion 7.1%. Source: Expandi."
+    },
+    {
+      "type": "big_stat",
+      "after_heading": "Personalising the note barely changes acceptance, but it nearly doubles your reply rate",
+      "meta": "Personalised vs generic connection notes",
+      "value": "9.36%",
+      "line": "Personalised connection notes drive a 9.36% reply rate, against 5.44% for a bare request.",
+      "chips": ["Personalised: 9.36%", "Generic: 5.44%", "Acceptance barely moves"],
+      "source": "Source: Belkins, 2026 LinkedIn outreach study",
+      "alt": "Personalised LinkedIn connection notes drive a 9.36% reply rate versus 5.44% for generic requests. Source: Belkins."
+    },
+    {
+      "type": "bars",
+      "after_heading": "The third message earns the reply, not the first or the fifth",
+      "meta": "Reply rate by message number",
+      "headline": "The third message earns the reply",
+      "rows": [["Message 1", 6.3], ["Message 2", 6.8], ["Message 3", 9.8], ["Message 5+", 5.0]],
+      "max": 10,
+      "source": "Source: Expandi, State of LinkedIn Outreach H2 2026",
+      "alt": "LinkedIn message reply rate by sequence position: message 1 is 6.3%, message 2 is 6.8%, message 3 is 9.8%, message 5 and beyond is 5.0%. Source: Expandi."
+    },
+    {
+      "type": "bars",
+      "after_heading": "Morning sends get accepted. Afternoon and evening sends do not catch up",
+      "meta": "Connection acceptance by send time",
+      "headline": "Morning sends get accepted more",
+      "rows": [["Morning", 32, "~32%"], ["Evening", 23.5, "23-24%"]],
+      "max": 35,
+      "source": "Source: Expandi, State of LinkedIn Outreach H2 2026",
+      "alt": "Morning LinkedIn connection requests are accepted at about 32%, versus 23 to 24% for evening sends. Source: Expandi."
+    },
+    {
+      "type": "checklist",
+      "after_heading": "Building a LinkedIn outreach system around this data",
+      "meta": "Build the system, not the volume",
+      "headline": "The LinkedIn outreach system checklist",
+      "items": [
+        ["Fix targeting first", "Acceptance is the ceiling on everything else"],
+        ["Personalise the note", "Lifts reply rate, not acceptance"],
+        ["Cap the sequence at 3-4", "The third message does the most work"],
+        ["Schedule for mornings", "Lifts acceptance, not reply"]
+      ],
+      "cta": "More breakdowns like this: socialsprint.co/resources",
+      "alt": "A four-step checklist for a LinkedIn outreach system: fix targeting, personalise the note, cap the sequence at 3 to 4 messages, schedule for mornings."
+    }
+  ]
+}

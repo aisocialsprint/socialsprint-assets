@@ -1,0 +1,52 @@
+[
+  {
+    "kind": "hero",
+    "metaphor": "compare",
+    "file": "hero.jpg",
+    "alt": "LinkedIn connection acceptance sits at 28.5% and message reply rate at 10.4%. Source: Expandi, State of LinkedIn Outreach H2 2026.",
+    "bytes": 56992
+  },
+  {
+    "kind": "bars",
+    "file": "01-bars.webp",
+    "alt": "Message reply rate by industry: Staffing and Recruiting 18.9%, Computer Software 8.8%, Apparel and Fashion 7.1%. Source: Expandi.",
+    "after_heading": "Your industry and company size change the number more than your message does",
+    "bytes": 34904
+  },
+  {
+    "kind": "big_stat",
+    "file": "02-big_stat.webp",
+    "alt": "Personalised LinkedIn connection notes drive a 9.36% reply rate versus 5.44% for generic requests. Source: Belkins.",
+    "after_heading": "Personalising the note barely changes acceptance, but it nearly doubles your reply rate",
+    "bytes": 43854
+  },
+  {
+    "kind": "bars",
+    "file": "03-bars.webp",
+    "alt": "LinkedIn message reply rate by sequence position: message 1 is 6.3%, message 2 is 6.8%, message 3 is 9.8%, message 5 and beyond is 5.0%. Source: Expandi.",
+    "after_heading": "The third message earns the reply, not the first or the fifth",
+    "bytes": 33376
+  },
+  {
+    "kind": "bars",
+    "file": "04-bars.webp",
+    "alt": "Morning LinkedIn connection requests are accepted at about 32%, versus 23 to 24% for evening sends. Source: Expandi.",
+    "after_heading": "Morning sends get accepted. Afternoon and evening sends do not catch up",
+    "bytes": 28468
+  },
+  {
+    "kind": "checklist",
+    "file": "05-checklist.webp",
+    "alt": "A four-step checklist for a LinkedIn outreach system: fix targeting, personalise the note, cap the sequence at 3 to 4 messages, schedule for mornings.",
+    "after_heading": "Building a LinkedIn outreach system around this data",
+    "bytes": 51132
+  },
+  {
+    "kind": "analyser",
+    "file": "zz-analyser.webp",
+    "link": "https://socialsprint.co/profile-analyzer",
+    "alt": "LinkedIn profile score of 73 out of 100. Score your own profile free with the SocialSprint Profile Analyser.",
+    "after_heading": "__END__",
+    "bytes": 63758
+  }
+]
