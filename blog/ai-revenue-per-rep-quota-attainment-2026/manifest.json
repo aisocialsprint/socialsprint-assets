@@ -1,0 +1,45 @@
+[
+  {
+    "kind": "hero",
+    "metaphor": "compare",
+    "file": "hero.jpg",
+    "alt": "AI-heavy sales teams generate 77% more revenue per rep than low-AI-use teams. Source: Gong Labs, State of Revenue AI 2026.",
+    "bytes": 55123
+  },
+  {
+    "kind": "bars",
+    "file": "01-bars.webp",
+    "alt": "Average rep quota attainment fell from 52% to 46% even as AI adoption rose. Source: Gong Labs, State of Revenue AI 2026.",
+    "after_heading": "The Quota Attainment Paradox",
+    "bytes": 34566
+  },
+  {
+    "kind": "big_stat",
+    "file": "02-big_stat.webp",
+    "alt": "Teams using revenue-specific AI reported 85% greater commercial impact than teams using generic AI tools. Source: Gong Labs, State of Revenue AI 2026.",
+    "after_heading": "Revenue-Specific AI vs. Generic Tools: The 13-Point Gap",
+    "bytes": 36034
+  },
+  {
+    "kind": "framework",
+    "file": "03-framework.webp",
+    "alt": "Top-percentile teams review forecasts separately, assign an AI owner, and measure commercial impact rather than usage. Source: Gong Labs, State of Revenue AI 2026.",
+    "after_heading": "What High-Commercial-Impact Teams Do Differently",
+    "bytes": 48672
+  },
+  {
+    "kind": "checklist",
+    "file": "04-checklist.webp",
+    "alt": "A three-step weekly review: compare win rates, track quota attainment by AI use, and name one AI owner.",
+    "after_heading": "Building a Team System Around AI, Not Just Tools",
+    "bytes": 41530
+  },
+  {
+    "kind": "analyser",
+    "file": "zz-analyser.webp",
+    "link": "https://socialsprint.co/profile-analyzer",
+    "alt": "LinkedIn profile score of 73 out of 100. Score your own profile free with the SocialSprint Profile Analyser.",
+    "after_heading": "__END__",
+    "bytes": 63758
+  }
+]

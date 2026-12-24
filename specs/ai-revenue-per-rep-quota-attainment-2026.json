@@ -1,0 +1,61 @@
+{
+ "slug": "ai-revenue-per-rep-quota-attainment-2026",
+ "title": "AI revenue per rep up 77%, yet quota attainment fell",
+ "hero": {
+   "metaphor": "compare",
+   "rows": [["Low AI use teams", 100], ["High AI use teams", 177]],
+   "value": "77%",
+   "label": "more revenue per rep",
+   "alt": "AI-heavy sales teams generate 77% more revenue per rep than low-AI-use teams. Source: Gong Labs, State of Revenue AI 2026."
+ },
+ "visuals": [
+  {
+    "type": "bars",
+    "after_heading": "The Quota Attainment Paradox",
+    "meta": "Gong Labs, State of Revenue AI 2026",
+    "headline": "Quota attainment fell as AI use rose",
+    "rows": [["Prior period", 52], ["2025", 46]],
+    "max": 100,
+    "unit": "%",
+    "note": "Measured across 3,613 companies and 7.1 million sales opportunities.",
+    "source": "Source: Gong Labs, State of Revenue AI 2026",
+    "alt": "Average rep quota attainment fell from 52% to 46% even as AI adoption rose. Source: Gong Labs, State of Revenue AI 2026."
+  },
+  {
+    "type": "big_stat",
+    "after_heading": "Revenue-Specific AI vs. Generic Tools: The 13-Point Gap",
+    "meta": "Revenue-specific AI vs. generic tools",
+    "value": "85%",
+    "line": "greater commercial impact for teams using revenue-specific AI instead of generic tools",
+    "chips": ["13% more growth", "2x forecasting use"],
+    "source": "Source: Gong Labs, State of Revenue AI 2026",
+    "alt": "Teams using revenue-specific AI reported 85% greater commercial impact than teams using generic AI tools. Source: Gong Labs, State of Revenue AI 2026."
+  },
+  {
+    "type": "framework",
+    "after_heading": "What High-Commercial-Impact Teams Do Differently",
+    "meta": "What top-percentile teams do",
+    "headline": "Three habits of top-percentile teams",
+    "items": [
+      {"title": "Review forecasts", "text": "Compare AI-assisted and non-AI-assisted deals separately."},
+      {"title": "Assign an owner", "text": "One person owns AI adoption, not every rep deciding alone."},
+      {"title": "Measure impact", "text": "Track win rate and revenue, not logins or prompts sent."}
+    ],
+    "source": "Source: Gong Labs, State of Revenue AI 2026",
+    "alt": "Top-percentile teams review forecasts separately, assign an AI owner, and measure commercial impact rather than usage. Source: Gong Labs, State of Revenue AI 2026."
+  },
+  {
+    "type": "checklist",
+    "after_heading": "Building a Team System Around AI, Not Just Tools",
+    "meta": "Weekly review",
+    "headline": "A simple weekly AI review",
+    "items": [
+      ["Compare win rates", "AI-assisted vs non-AI-assisted deals, weekly"],
+      ["Track quota attainment", "Rep-level, by AI use, over a full quarter"],
+      ["Name one AI owner", "Someone accountable for adoption, not just access"]
+    ],
+    "cta": "More breakdowns like this: socialsprint.co/resources",
+    "alt": "A three-step weekly review: compare win rates, track quota attainment by AI use, and name one AI owner."
+  }
+ ]
+}
