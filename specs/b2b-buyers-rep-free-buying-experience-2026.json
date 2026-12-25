@@ -1,0 +1,59 @@
+{
+  "slug": "b2b-buyers-rep-free-buying-experience-2026",
+  "title": "67% of B2B buyers want a rep-free experience in 2026",
+  "hero": {
+    "metaphor": "compare",
+    "rows": [["2025", 61], ["2026", 67]],
+    "value": "67%",
+    "label": "now want a rep-free purchase",
+    "alt": "67% of B2B buyers now prefer a rep-free buying experience, up from 61% a year earlier. Source: Gartner, March 2026."
+  },
+  "visuals": [
+    {
+      "type": "quote",
+      "after_heading": "What Gartner's 2026 survey actually found",
+      "mode": "person",
+      "name": "A. Cruz",
+      "role": "Senior principal analyst, Gartner sales practice",
+      "text": "B2B buyers are progressing through critical buying tasks in more autonomous ways.",
+      "meta": "Gartner analyst",
+      "source": "Source: Gartner, via Digital Commerce 360, March 2026",
+      "alt": "Quote from Alyssa Cruz, senior principal analyst at Gartner: B2B buyers are progressing through critical buying tasks in more autonomous ways. Source: Gartner, via Digital Commerce 360, March 2026."
+    },
+    {
+      "type": "big_stat",
+      "after_heading": "Why buyers are choosing the rep-free path",
+      "meta": "AI in the buying process",
+      "value": "45%",
+      "line": "of B2B buyers say they used AI tools during a recent purchase.",
+      "chips": ["Search", "Compare", "Summarise", "Validate"],
+      "source": "Source: Gartner, via Digital Commerce 360, March 2026",
+      "alt": "45% of B2B buyers say they used AI tools during a recent purchase. Source: Gartner, via Digital Commerce 360, March 2026."
+    },
+    {
+      "type": "people",
+      "after_heading": "The catch: buyers still want a human to check their work",
+      "count": 6.9,
+      "meta": "Validating AI with a human",
+      "headline": "7 in 10 buyers still want a rep to check AI-sourced insights",
+      "in_label": "Validate with rep",
+      "out_label": "Trust AI alone",
+      "source": "Source: Gartner, May 2026",
+      "alt": "69% of B2B buyers turn to a sales rep to validate AI-generated insights before acting on them. Source: Gartner, May 2026."
+    },
+    {
+      "type": "framework",
+      "after_heading": "How sales teams should adjust their system in 2026",
+      "meta": "Four fixes",
+      "headline": "Four fixes for the rep-free shift",
+      "items": [
+        {"title": "Audit the trail", "text": "Check what buyers find about your team before any call."},
+        {"title": "Judgment over info", "text": "Replace feature posts with a clear fit-or-not position."},
+        {"title": "Protect validation", "text": "Give reps the fit-check conversation buyers still want."},
+        {"title": "Review monthly", "text": "The preference is still moving, so check it often."}
+      ],
+      "source": "Source: SocialSprint analysis",
+      "alt": "Four fixes for B2B sales teams responding to the rep-free buying shift: audit the trail, lead with judgment over information, protect the validation conversation, and review monthly."
+    }
+  ]
+}
