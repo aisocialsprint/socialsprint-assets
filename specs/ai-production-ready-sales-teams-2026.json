@@ -1,0 +1,68 @@
+{
+  "slug": "ai-production-ready-sales-teams-2026",
+  "title": "AI adoption hits 100%. Only 20.6% call it production-ready",
+  "hero": {
+    "metaphor": "compare",
+    "rows": [["Use AI", 100], ["Production-ready", 20.6]],
+    "value": "20.6%",
+    "label": "call it production-ready",
+    "alt": "100% of revenue leaders use AI, but only 20.6% call their AI strategy production-ready. Source: Salesloft 2026 US Revenue Benchmark Report."
+  },
+  "visuals": [
+    {
+      "type": "bars",
+      "after_heading": "The gap between adoption and production-ready AI",
+      "meta": "AI maturity",
+      "headline": "100% use AI. Only 20.6% call it ready",
+      "rows": [["Use AI", 100], ["Experimenting", 28.2], ["Production-ready", 20.6]],
+      "max": 100,
+      "source": "Source: Salesloft, 2026 US Revenue Benchmark Report",
+      "alt": "100% of revenue leaders use AI, 28.2% are still experimenting, and only 20.6% call their AI strategy production-ready. Source: Salesloft 2026 US Revenue Benchmark Report."
+    },
+    {
+      "type": "quote",
+      "after_heading": "Why most AI deployments stall at experimentation",
+      "mode": "person",
+      "name": "Steve Cox",
+      "role": "CEO, Salesloft",
+      "text": "Revenue teams don't have an AI access problem anymore.",
+      "source": "Source: Salesloft, 2026 US Revenue Benchmark Report",
+      "alt": "Steve Cox, CEO of Salesloft: Revenue teams don't have an AI access problem anymore. Source: Salesloft 2026 US Revenue Benchmark Report."
+    },
+    {
+      "type": "people",
+      "after_heading": "The CRM data problem hiding underneath the AI hype",
+      "meta": "CRM data quality",
+      "headline": "55.6% of CRM data is subjective seller reporting",
+      "total": 10,
+      "count": 5.6,
+      "in_label": "Subjective",
+      "out_label": "System-logged",
+      "source": "Source: Salesloft, 2026 US Revenue Benchmark Report",
+      "alt": "55.6% of leaders say their CRM information is mostly based on subjective seller reporting rather than system-captured activity. Source: Salesloft 2026 US Revenue Benchmark Report."
+    },
+    {
+      "type": "bars",
+      "after_heading": "AI hasn't closed the performance gap it was meant to close",
+      "meta": "Performance gap",
+      "headline": "Top sellers still carry the revenue",
+      "rows": [["Pipeline quotas up", 68.4], ["Avg quota attainment", 62], ["Top 10% revenue share", 47.4]],
+      "max": 100,
+      "source": "Source: Salesloft, 2026 US Revenue Benchmark Report",
+      "alt": "68.4% of leaders report higher pipeline quotas, average quota attainment is 62%, and the top 10% of sellers still generate 47.4% of closed-won revenue. Source: Salesloft 2026 US Revenue Benchmark Report."
+    },
+    {
+      "type": "framework",
+      "after_heading": "What production-ready AI actually requires",
+      "meta": "Closing the gap",
+      "headline": "Three moves that separate the 20.6%",
+      "items": [
+        {"title": "Fix the data layer", "text": "Clean CRM data before scaling any model."},
+        {"title": "Start in guided mode", "text": "Define what evidence earns more autonomy."},
+        {"title": "Tie it to coaching", "text": "Make AI part of existing deal reviews."}
+      ],
+      "source": "Source: SocialSprint analysis of Salesloft, 2026 US Revenue Benchmark Report",
+      "alt": "Three steps to move from AI adoption to production-ready AI: fix CRM data quality, start every deployment in guided mode, and tie it to an existing coaching cadence."
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "kind": "hero",
+    "metaphor": "compare",
+    "file": "hero.jpg",
+    "alt": "100% of revenue leaders use AI, but only 20.6% call their AI strategy production-ready. Source: Salesloft 2026 US Revenue Benchmark Report.",
+    "bytes": 58730
+  },
+  {
+    "kind": "bars",
+    "file": "01-bars.webp",
+    "alt": "100% of revenue leaders use AI, 28.2% are still experimenting, and only 20.6% call their AI strategy production-ready. Source: Salesloft 2026 US Revenue Benchmark Report.",
+    "after_heading": "The gap between adoption and production-ready AI",
+    "bytes": 29638
+  },
+  {
+    "kind": "quote",
+    "file": "02-quote.webp",
+    "alt": "Steve Cox, CEO of Salesloft: Revenue teams don't have an AI access problem anymore. Source: Salesloft 2026 US Revenue Benchmark Report.",
+    "after_heading": "Why most AI deployments stall at experimentation",
+    "bytes": 27756
+  },
+  {
+    "kind": "people",
+    "file": "03-people.webp",
+    "alt": "55.6% of leaders say their CRM information is mostly based on subjective seller reporting rather than system-captured activity. Source: Salesloft 2026 US Revenue Benchmark Report.",
+    "after_heading": "The CRM data problem hiding underneath the AI hype",
+    "bytes": 37906
+  },
+  {
+    "kind": "bars",
+    "file": "04-bars.webp",
+    "alt": "68.4% of leaders report higher pipeline quotas, average quota attainment is 62%, and the top 10% of sellers still generate 47.4% of closed-won revenue. Source: Salesloft 2026 US Revenue Benchmark Report.",
+    "after_heading": "AI hasn't closed the performance gap it was meant to close",
+    "bytes": 32876
+  },
+  {
+    "kind": "framework",
+    "file": "05-framework.webp",
+    "alt": "Three steps to move from AI adoption to production-ready AI: fix CRM data quality, start every deployment in guided mode, and tie it to an existing coaching cadence.",
+    "after_heading": "What production-ready AI actually requires",
+    "bytes": 45438
+  },
+  {
+    "kind": "analyser",
+    "file": "zz-analyser.webp",
+    "link": "https://socialsprint.co/profile-analyzer",
+    "alt": "LinkedIn profile score of 73 out of 100. Score your own profile free with the SocialSprint Profile Analyser.",
+    "after_heading": "__END__",
+    "bytes": 63758
+  }
+]
