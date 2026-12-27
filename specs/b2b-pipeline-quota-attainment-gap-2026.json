@@ -1,0 +1,67 @@
+{
+  "slug": "b2b-pipeline-quota-attainment-gap-2026",
+  "title": "B2B pipeline is growing. Quota attainment still isn't",
+  "hero": {
+    "metaphor": "compare",
+    "rows": [["Pipeline growth", 47.2], ["Quota attainment", 37.1], ["Opportunities won", 39.7]],
+    "value": "47.2%",
+    "label": "say pipeline grew this year",
+    "alt": "47.2% of B2B sales leaders report more qualified pipeline in 2026, but only 37.1% report more reps hitting quota and 39.7% more opportunities won. Source: RAIN Group 2026 B2B Sales Challenges Report."
+  },
+  "visuals": [
+    {
+      "type": "quote",
+      "after_heading": "The data: pipeline is up, results aren't",
+      "mode": "person",
+      "name": "Scott McDonald",
+      "role": "CEO, RAIN Group",
+      "text": "Our latest research shows that pipeline growth alone doesn't guarantee stronger sales performance.",
+      "source": "Source: RAIN Group, 2026 B2B Sales Challenges Report release",
+      "alt": "Quote from Scott McDonald, CEO of RAIN Group: pipeline growth alone doesn't guarantee stronger sales performance."
+    },
+    {
+      "type": "bars",
+      "after_heading": "Why a fuller pipeline isn't converting",
+      "meta": "RAIN Group, 2026",
+      "headline": "Three places pipeline growth leaks out",
+      "rows": [["Longer sales cycles", 83.0], ["No-decision losses stuck", 78.8], ["Qualified opportunity gap", 79.3]],
+      "max": 100,
+      "source": "Source: RAIN Group 2026 B2B Sales Challenges Report",
+      "alt": "83.0% rate longer sales cycles a challenge, 78.8% say no-decision losses stayed flat or rose, 79.3% struggle to generate qualified opportunities. Source: RAIN Group 2026 B2B Sales Challenges Report."
+    },
+    {
+      "type": "big_stat",
+      "after_heading": "The skills gap behind the number",
+      "meta": "RAIN Group, 2026",
+      "value": "2.3x",
+      "line": "Teams with more opportunities won were 2.3 times as likely to rate value communication as no challenge at all.",
+      "chips": ["Value comms 2.3x", "Buyer process 1.7x"],
+      "source": "Source: RAIN Group 2026 B2B Sales Challenges Report",
+      "alt": "Teams whose opportunities won improved were 2.3 times as likely to rate value communication as not at all challenging. Source: RAIN Group 2026 B2B Sales Challenges Report."
+    },
+    {
+      "type": "people",
+      "after_heading": "Coaching is the lever managers aren't pulling hard enough",
+      "count": 7.3,
+      "meta": "RAIN Group, 2026",
+      "headline": "Most sales managers find coaching their team genuinely hard",
+      "in_label": "Find it hard",
+      "out_label": "Don't",
+      "source": "Source: RAIN Group 2026 B2B Sales Challenges Report (72.7%)",
+      "alt": "72.7% of sales leaders say coaching their sales force effectively is challenging. Source: RAIN Group 2026 B2B Sales Challenges Report."
+    },
+    {
+      "type": "framework",
+      "after_heading": "Closing the gap without adding headcount",
+      "meta": "A lighter weekly system",
+      "headline": "Three habits that close the gap",
+      "items": [
+        {"title": "Monday review", "text": "15 minutes on deals that moved stages, not total pipeline value."},
+        {"title": "Monthly coaching slot", "text": "One skill at a time: value comms, then buyer-process understanding."},
+        {"title": "Shared scorecard", "text": "Track cycle length and no-decision rate next to pipeline value."}
+      ],
+      "source": "Source: SocialSprint, based on RAIN Group 2026 B2B Sales Challenges Report",
+      "alt": "Three weekly habits to close the pipeline-to-quota gap: a Monday pipeline review, a monthly coaching slot, and a shared scorecard."
+    }
+  ]
+}

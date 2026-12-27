@@ -1,0 +1,52 @@
+[
+  {
+    "kind": "hero",
+    "metaphor": "compare",
+    "file": "hero.jpg",
+    "alt": "47.2% of B2B sales leaders report more qualified pipeline in 2026, but only 37.1% report more reps hitting quota and 39.7% more opportunities won. Source: RAIN Group 2026 B2B Sales Challenges Report.",
+    "bytes": 61838
+  },
+  {
+    "kind": "quote",
+    "file": "01-quote.webp",
+    "alt": "Quote from Scott McDonald, CEO of RAIN Group: pipeline growth alone doesn't guarantee stronger sales performance.",
+    "after_heading": "The data: pipeline is up, results aren't",
+    "bytes": 39286
+  },
+  {
+    "kind": "bars",
+    "file": "02-bars.webp",
+    "alt": "83.0% rate longer sales cycles a challenge, 78.8% say no-decision losses stayed flat or rose, 79.3% struggle to generate qualified opportunities. Source: RAIN Group 2026 B2B Sales Challenges Report.",
+    "after_heading": "Why a fuller pipeline isn't converting",
+    "bytes": 34460
+  },
+  {
+    "kind": "big_stat",
+    "file": "03-big_stat.webp",
+    "alt": "Teams whose opportunities won improved were 2.3 times as likely to rate value communication as not at all challenging. Source: RAIN Group 2026 B2B Sales Challenges Report.",
+    "after_heading": "The skills gap behind the number",
+    "bytes": 36210
+  },
+  {
+    "kind": "people",
+    "file": "04-people.webp",
+    "alt": "72.7% of sales leaders say coaching their sales force effectively is challenging. Source: RAIN Group 2026 B2B Sales Challenges Report.",
+    "after_heading": "Coaching is the lever managers aren't pulling hard enough",
+    "bytes": 41198
+  },
+  {
+    "kind": "framework",
+    "file": "05-framework.webp",
+    "alt": "Three weekly habits to close the pipeline-to-quota gap: a Monday pipeline review, a monthly coaching slot, and a shared scorecard.",
+    "after_heading": "Closing the gap without adding headcount",
+    "bytes": 52358
+  },
+  {
+    "kind": "analyser",
+    "file": "zz-analyser.webp",
+    "link": "https://socialsprint.co/profile-analyzer",
+    "alt": "LinkedIn profile score of 73 out of 100. Score your own profile free with the SocialSprint Profile Analyser.",
+    "after_heading": "__END__",
+    "bytes": 63758
+  }
+]
