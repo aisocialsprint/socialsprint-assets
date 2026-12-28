@@ -1,0 +1,66 @@
+{
+  "slug": "ai-sales-agents-data-readiness-2026",
+  "title": "AI sales agents are coming. Is your data ready?",
+  "hero": {
+    "metaphor": "split",
+    "pct": 19,
+    "value": "19%",
+    "label": "is inaccessible to AI agents",
+    "alt": "19% of company data is inaccessible to the systems AI agents need. Source: Salesforce, 2026 State of Sales report."
+  },
+  "visuals": [
+    {
+      "type": "bars",
+      "after_heading": "What Salesforce's 2026 data actually shows",
+      "meta": "AI agent adoption",
+      "headline": "Adoption climbs from 54% to 90% by 2027",
+      "rows": [["Using AI agents now", 54], ["Expected to use by 2027", 90]],
+      "max": 100,
+      "source": "Source: Salesforce, 2026 State of Sales report",
+      "alt": "54% of sellers already use AI agents, rising to close to 90% expected by 2027. Source: Salesforce, 2026 State of Sales report."
+    },
+    {
+      "type": "people",
+      "after_heading": "Why sellers expect agents to save a third of their prospecting time",
+      "count": 3.4,
+      "meta": "Seller expectation",
+      "headline": "Sellers expect a third of research time back",
+      "in_label": "Time saved",
+      "out_label": "Time spent",
+      "source": "Source: Salesforce, 2026 State of Sales report",
+      "alt": "Sellers expect AI agents to cut prospect-research time by 34%. Source: Salesforce, 2026 State of Sales report."
+    },
+    {
+      "type": "quote",
+      "after_heading": "The 19% data gap that could erase those gains",
+      "mode": "none",
+      "meta": "Key idea",
+      "text": "An agent cannot flag what it cannot see.",
+      "source": "SocialSprint analysis of Salesforce, 2026 State of Sales report",
+      "alt": "Key idea card: an AI agent cannot flag data it cannot see, so a gap looks identical to a correct answer."
+    },
+    {
+      "type": "framework",
+      "after_heading": "Data hygiene is now a rollout step, not an IT afterthought",
+      "meta": "Before rollout",
+      "headline": "Three checks before trusting an agent",
+      "items": [
+        {"title": "Fix access first", "text": "Data accessibility matters more than accuracy for agent output."},
+        {"title": "Audit agent fields", "text": "Check only the fields the agent actually touches before rollout."},
+        {"title": "Test on clean data", "text": "Compare output on clean accounts versus gapped ones before scaling."}
+      ],
+      "source": "Source: Salesforce, 2026 State of Sales report",
+      "alt": "Three practical checks before trusting an AI agent's output, based on Salesforce's 2026 data readiness findings."
+    },
+    {
+      "type": "big_stat",
+      "after_heading": "Why the 90% adoption number should worry sceptics and believers alike",
+      "meta": "The real bottleneck",
+      "value": "74%",
+      "line": "of AI-using teams are now prioritising data hygiene before scaling agents.",
+      "chips": ["54% adopted now", "19% data gap", "90% by 2027"],
+      "source": "Source: Salesforce, 2026 State of Sales report",
+      "alt": "74% of AI-using sales teams are now prioritising data hygiene before they can capture AI agent gains. Source: Salesforce, 2026 State of Sales report."
+    }
+  ]
+}

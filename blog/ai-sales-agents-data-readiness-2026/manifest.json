@@ -1,0 +1,52 @@
+[
+  {
+    "kind": "hero",
+    "metaphor": "split",
+    "file": "hero.jpg",
+    "alt": "19% of company data is inaccessible to the systems AI agents need. Source: Salesforce, 2026 State of Sales report.",
+    "bytes": 47333
+  },
+  {
+    "kind": "bars",
+    "file": "01-bars.webp",
+    "alt": "54% of sellers already use AI agents, rising to close to 90% expected by 2027. Source: Salesforce, 2026 State of Sales report.",
+    "after_heading": "What Salesforce's 2026 data actually shows",
+    "bytes": 30542
+  },
+  {
+    "kind": "people",
+    "file": "02-people.webp",
+    "alt": "Sellers expect AI agents to cut prospect-research time by 34%. Source: Salesforce, 2026 State of Sales report.",
+    "after_heading": "Why sellers expect agents to save a third of their prospecting time",
+    "bytes": 33310
+  },
+  {
+    "kind": "quote",
+    "file": "03-quote.webp",
+    "alt": "Key idea card: an AI agent cannot flag data it cannot see, so a gap looks identical to a correct answer.",
+    "after_heading": "The 19% data gap that could erase those gains",
+    "bytes": 22576
+  },
+  {
+    "kind": "framework",
+    "file": "04-framework.webp",
+    "alt": "Three practical checks before trusting an AI agent's output, based on Salesforce's 2026 data readiness findings.",
+    "after_heading": "Data hygiene is now a rollout step, not an IT afterthought",
+    "bytes": 50632
+  },
+  {
+    "kind": "big_stat",
+    "file": "05-big_stat.webp",
+    "alt": "74% of AI-using sales teams are now prioritising data hygiene before they can capture AI agent gains. Source: Salesforce, 2026 State of Sales report.",
+    "after_heading": "Why the 90% adoption number should worry sceptics and believers alike",
+    "bytes": 32878
+  },
+  {
+    "kind": "analyser",
+    "file": "zz-analyser.webp",
+    "link": "https://socialsprint.co/profile-analyzer",
+    "alt": "LinkedIn profile score of 73 out of 100. Score your own profile free with the SocialSprint Profile Analyser.",
+    "after_heading": "__END__",
+    "bytes": 63758
+  }
+]
