@@ -1,0 +1,60 @@
+{
+  "slug": "sales-manager-high-performing-teams-gap-2026",
+  "title": "Only 18% of Sales Managers Lead High-Performing Teams",
+  "hero": {
+    "metaphor": "split",
+    "pct": 18,
+    "value": "18%",
+    "label": "lead a high-performing team",
+    "alt": "Only 18% of sales managers report leading a high-performing team, despite high activity levels. Source: Gartner, July 2026."
+  },
+  "visuals": [
+    {
+      "type": "bars",
+      "after_heading": "Why this is a system problem, not a people problem",
+      "meta": "Gartner benchmark, July 2026",
+      "headline": "Where the other 82% stand",
+      "rows": [["Lead a high-performing team", 18], ["Everyone else", 82]],
+      "max": 100,
+      "source": "Source: Gartner, Benchmark Sales Manager Activities to Enhance Commercial Performance, July 2026",
+      "alt": "Only 18% of sales managers lead a high-performing team; 82% do not. Source: Gartner, July 2026."
+    },
+    {
+      "type": "framework",
+      "after_heading": "The activity trap: busy managers, flat results",
+      "meta": "Gartner, 300+ sales managers",
+      "headline": "Where high performers spend their time",
+      "items": [
+        {"title": "Adapt messaging", "text": "Tailor messages for local markets instead of one script."},
+        {"title": "Help deals advance", "text": "Step in directly to move a stalled deal forward."},
+        {"title": "Negotiate for sellers", "text": "Join the negotiation instead of staying hands-off."},
+        {"title": "Solve deal problems", "text": "Work the specific blocker with the rep, not around them."}
+      ],
+      "source": "Source: Gartner, survey of 300+ sales managers",
+      "alt": "Gartner's survey of 300+ sales managers found high performers prioritise adapting messaging, helping deals advance, negotiating for sellers and solving deal problems. Source: Gartner."
+    },
+    {
+      "type": "checklist",
+      "after_heading": "The fix: audit the manager's week, not the rep's",
+      "meta": "Weekly audit",
+      "headline": "Audit the manager's week, not the rep's",
+      "items": [
+        ["Log time for one week", "Customer-facing, internal process, development"],
+        ["Compare the split to quota attainment", "Check it against the quarter's actual numbers"],
+        ["Delegate one internal task", "If customer-facing time is under a third of the week"],
+        ["Re-check after 30 days", "Look for movement, not a perfect ratio"]
+      ],
+      "cta": "More breakdowns like this: socialsprint.co/resources",
+      "alt": "A four-step weekly audit for sales manager time: log hours, compare the split to quota attainment, delegate one internal task, recheck after 30 days."
+    },
+    {
+      "type": "quote",
+      "after_heading": "What this means for how managers show up day to day",
+      "mode": "none",
+      "meta": "Key idea",
+      "text": "Would a buyer notice what you did this week?",
+      "source": "SocialSprint",
+      "alt": "Key idea from the article: would a buyer notice what a sales manager did this week."
+    }
+  ]
+}

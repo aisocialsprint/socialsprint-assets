@@ -1,0 +1,45 @@
+[
+  {
+    "kind": "hero",
+    "metaphor": "split",
+    "file": "hero.jpg",
+    "alt": "Only 18% of sales managers report leading a high-performing team, despite high activity levels. Source: Gartner, July 2026.",
+    "bytes": 52703
+  },
+  {
+    "kind": "bars",
+    "file": "01-bars.webp",
+    "alt": "Only 18% of sales managers lead a high-performing team; 82% do not. Source: Gartner, July 2026.",
+    "after_heading": "Why this is a system problem, not a people problem",
+    "bytes": 31466
+  },
+  {
+    "kind": "framework",
+    "file": "02-framework.webp",
+    "alt": "Gartner's survey of 300+ sales managers found high performers prioritise adapting messaging, helping deals advance, negotiating for sellers and solving deal problems. Source: Gartner.",
+    "after_heading": "The activity trap: busy managers, flat results",
+    "bytes": 59088
+  },
+  {
+    "kind": "checklist",
+    "file": "03-checklist.webp",
+    "alt": "A four-step weekly audit for sales manager time: log hours, compare the split to quota attainment, delegate one internal task, recheck after 30 days.",
+    "after_heading": "The fix: audit the manager's week, not the rep's",
+    "bytes": 55542
+  },
+  {
+    "kind": "quote",
+    "file": "04-quote.webp",
+    "alt": "Key idea from the article: would a buyer notice what a sales manager did this week.",
+    "after_heading": "What this means for how managers show up day to day",
+    "bytes": 20942
+  },
+  {
+    "kind": "analyser",
+    "file": "zz-analyser.webp",
+    "link": "https://socialsprint.co/profile-analyzer",
+    "alt": "LinkedIn profile score of 73 out of 100. Score your own profile free with the SocialSprint Profile Analyser.",
+    "after_heading": "__END__",
+    "bytes": 63758
+  }
+]
