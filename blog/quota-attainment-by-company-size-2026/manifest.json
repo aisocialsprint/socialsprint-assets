@@ -1,0 +1,52 @@
+[
+  {
+    "kind": "hero",
+    "metaphor": "compare",
+    "file": "hero.jpg",
+    "alt": "Quota attainment drops from 72% at companies with 1 to 50 employees to 58% at companies with 201 or more employees. Source: Optifai, 2026.",
+    "bytes": 65336
+  },
+  {
+    "kind": "bars",
+    "file": "01-bars.webp",
+    "alt": "Quota attainment falls from 72% at 1 to 50 employees, to 65% at 51 to 200 employees, to 58% at 201+ employees. Source: Optifai.",
+    "after_heading": "The data: quota attainment falls as headcount rises",
+    "bytes": 39884
+  },
+  {
+    "kind": "quote",
+    "file": "02-quote.webp",
+    "alt": "Fullcast: the bureaucratic drift that turns realistic quotas into aspirational ones.",
+    "after_heading": "Why size changes the math: quota-to-rep distance",
+    "bytes": 30386
+  },
+  {
+    "kind": "people",
+    "file": "03-people.webp",
+    "alt": "58% of companies over-assign quotas 20 to 30% above realistic capacity. Source: Everstage, via Fullcast.",
+    "after_heading": "The quota design trap behind the gap",
+    "bytes": 40728
+  },
+  {
+    "kind": "checklist",
+    "file": "04-checklist.webp",
+    "alt": "Four warning signs that quota-setting has drifted away from the sales team carrying the number.",
+    "after_heading": "What breaks first as a scaleup grows past 50 people",
+    "bytes": 60242
+  },
+  {
+    "kind": "framework",
+    "file": "05-framework.webp",
+    "alt": "Three habits that help growing sales teams protect their quota attainment advantage.",
+    "after_heading": "How to protect the advantage as you scale",
+    "bytes": 54710
+  },
+  {
+    "kind": "analyser",
+    "file": "zz-analyser.webp",
+    "link": "https://socialsprint.co/profile-analyzer",
+    "alt": "LinkedIn profile score of 73 out of 100. Score your own profile free with the SocialSprint Profile Analyser.",
+    "after_heading": "__END__",
+    "bytes": 63758
+  }
+]

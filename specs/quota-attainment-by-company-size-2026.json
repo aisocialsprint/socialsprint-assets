@@ -1,0 +1,72 @@
+{
+ "slug": "quota-attainment-by-company-size-2026",
+ "title": "Quota attainment by company size: 72% vs 58% in 2026",
+ "hero": {
+   "metaphor": "compare",
+   "rows": [["1 to 50 employees", 72], ["51 to 200 employees", 65], ["201+ employees", 58]],
+   "value": "72%",
+   "label": "attainment at smallest teams",
+   "alt": "Quota attainment drops from 72% at companies with 1 to 50 employees to 58% at companies with 201 or more employees. Source: Optifai, 2026."
+ },
+ "visuals": [
+  {
+   "type": "bars",
+   "after_heading": "The data: quota attainment falls as headcount rises",
+   "meta": "Optifai Sales Ops Benchmark, 2026",
+   "headline": "Quota attainment drops as headcount grows",
+   "rows": [["1 to 50 employees", 72], ["51 to 200 employees", 65], ["201+ employees", 58]],
+   "avg": {"value": 65, "label": "All 939 companies: 65%"},
+   "source": "Source: Optifai, 939 B2B companies, Q2 2025 to Q1 2026",
+   "alt": "Quota attainment falls from 72% at 1 to 50 employees, to 65% at 51 to 200 employees, to 58% at 201+ employees. Source: Optifai."
+  },
+  {
+   "type": "quote",
+   "after_heading": "Why size changes the math: quota-to-rep distance",
+   "mode": "org",
+   "name": "Fullcast",
+   "role": "2026 analysis of Optifai's benchmark",
+   "text": "the bureaucratic drift that turns realistic quotas into aspirational ones",
+   "source": "Source: Fullcast, 2026 analysis of Optifai's 939-company dataset",
+   "alt": "Fullcast: the bureaucratic drift that turns realistic quotas into aspirational ones."
+  },
+  {
+   "type": "people",
+   "after_heading": "The quota design trap behind the gap",
+   "count": 5.8,
+   "total": 10,
+   "meta": "Quota design",
+   "headline": "58% of companies set quotas 20 to 30% above realistic capacity",
+   "in_label": "Over-assign",
+   "out_label": "Realistic",
+   "source": "Source: Everstage, cited in Fullcast's 2026 analysis",
+   "alt": "58% of companies over-assign quotas 20 to 30% above realistic capacity. Source: Everstage, via Fullcast."
+  },
+  {
+   "type": "checklist",
+   "after_heading": "What breaks first as a scaleup grows past 50 people",
+   "meta": "Warning signs",
+   "headline": "Signs your quota is drifting from reality",
+   "items": [
+     ["No sign-off on quotas", "Numbers arrive from finance with no sales manager check on territory realism"],
+     ["Setter skips pipeline review", "Whoever sets the number hasn't joined a pipeline call this quarter"],
+     ["Quarterly-only reviews", "Attainment checked every quarter instead of monitored weekly"],
+     ["Ramping reps measured flat", "New hires held to the same number as fully ramped reps"]
+   ],
+   "cta": "More breakdowns like this: socialsprint.co/resources",
+   "alt": "Four warning signs that quota-setting has drifted away from the sales team carrying the number."
+  },
+  {
+   "type": "framework",
+   "after_heading": "How to protect the advantage as you scale",
+   "meta": "How to protect it",
+   "headline": "Three habits that protect the gap",
+   "items": [
+     {"title": "Keep setter in room", "text": "Whoever sets quotas joins pipeline reviews monthly, not just reads a summary."},
+     {"title": "Review the spread", "text": "Track what share of reps are on pace weekly, not just the team's blended average."},
+     {"title": "Make it two-way", "text": "A 15-minute monthly check-in between manager and rep catches drift early."}
+   ],
+   "source": "Source: SocialSprint analysis of Optifai and Fullcast's 2026 quota data",
+   "alt": "Three habits that help growing sales teams protect their quota attainment advantage."
+  }
+ ]
+}
