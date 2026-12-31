@@ -1,0 +1,52 @@
+[
+  {
+    "kind": "hero",
+    "metaphor": "compare",
+    "file": "hero.jpg",
+    "alt": "Teams winning under 20% of deals carry 2.9x pipeline coverage but need 8.3x. Source: Norwest 2026 B2B Benchmark via SaaStr.",
+    "bytes": 56122
+  },
+  {
+    "kind": "bars",
+    "file": "01-bars.webp",
+    "alt": "Inbound's share of B2B pipeline fell from 45% in 2024 to 44% in 2025 to 29% in 2026. Source: Norwest 2026 B2B Benchmark via SaaStr.",
+    "after_heading": "Inbound's Collapse, By the Numbers",
+    "bytes": 28012
+  },
+  {
+    "kind": "bars",
+    "file": "02-bars.webp",
+    "alt": "Pipeline coverage needed ranges from 8.3x for teams winning under 20% of deals to 1.7x for teams winning 45% or more. Source: Norwest 2026 B2B Benchmark via SaaStr.",
+    "after_heading": "The Coverage Ratio Most Teams Are Getting Wrong",
+    "bytes": 38876
+  },
+  {
+    "kind": "people",
+    "file": "03-people.webp",
+    "alt": "Median AE quota attainment is 70% in 2026, falling to 60% at companies above $100M in revenue. Source: Norwest 2026 B2B Benchmark via SaaStr.",
+    "after_heading": "What This Is Doing to Quota Attainment",
+    "bytes": 35030
+  },
+  {
+    "kind": "big_stat",
+    "file": "04-big_stat.webp",
+    "alt": "Teams using AI for enablement report 78% median quota attainment versus 60% for other teams. Source: Norwest 2026 B2B Benchmark via SaaStr.",
+    "after_heading": "Why AI-Enabled Teams Are Pulling Ahead",
+    "bytes": 37802
+  },
+  {
+    "kind": "framework",
+    "file": "05-framework.webp",
+    "alt": "A three-step system for tracking self-sourced pipeline, setting coverage targets by win rate, and counting LinkedIn as a prospecting channel.",
+    "after_heading": "Building a Self-Sourced Pipeline System That Doesn't Burn Out Reps",
+    "bytes": 50538
+  },
+  {
+    "kind": "analyser",
+    "file": "zz-analyser.webp",
+    "link": "https://socialsprint.co/profile-analyzer",
+    "alt": "LinkedIn profile score of 73 out of 100. Score your own profile free with the SocialSprint Profile Analyser.",
+    "after_heading": "__END__",
+    "bytes": 63758
+  }
+]

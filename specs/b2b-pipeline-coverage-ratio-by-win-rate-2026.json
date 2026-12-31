@@ -1,0 +1,73 @@
+{
+ "slug": "b2b-pipeline-coverage-ratio-by-win-rate-2026",
+ "title": "B2B pipeline coverage ratios by win rate: 2026 data",
+ "hero": {
+   "metaphor": "compare",
+   "rows": [["Carried", 2.9], ["Needed", 8.3]],
+   "value": "8.3x",
+   "label": "needed under 20% win rate",
+   "alt": "Teams winning under 20% of deals carry 2.9x pipeline coverage but need 8.3x. Source: Norwest 2026 B2B Benchmark via SaaStr."
+ },
+ "visuals": [
+   {
+     "type": "bars",
+     "after_heading": "Inbound's Collapse, By the Numbers",
+     "meta": "B2B PIPELINE SOURCE MIX",
+     "headline": "Inbound's share of pipeline is collapsing",
+     "rows": [["2024", 45], ["2025", 44], ["2026", 29]],
+     "max": 50,
+     "unit": "%",
+     "highlight": "2026",
+     "source": "Source: Norwest 2026 B2B Benchmark via SaaStr",
+     "alt": "Inbound's share of B2B pipeline fell from 45% in 2024 to 44% in 2025 to 29% in 2026. Source: Norwest 2026 B2B Benchmark via SaaStr."
+   },
+   {
+     "type": "bars",
+     "after_heading": "The Coverage Ratio Most Teams Are Getting Wrong",
+     "meta": "COVERAGE NEEDED BY WIN RATE",
+     "headline": "Coverage needed drops as win rate climbs",
+     "rows": [["Under 20%", 8.3], ["20-29%", 4.0], ["30-44%", 2.9], ["45%+", 1.7]],
+     "max": 9,
+     "unit": "x",
+     "highlight": "Under 20%",
+     "note": "Most teams carry about 3x coverage regardless of win rate.",
+     "source": "Source: Norwest 2026 B2B Benchmark via SaaStr",
+     "alt": "Pipeline coverage needed ranges from 8.3x for teams winning under 20% of deals to 1.7x for teams winning 45% or more. Source: Norwest 2026 B2B Benchmark via SaaStr."
+   },
+   {
+     "type": "people",
+     "after_heading": "What This Is Doing to Quota Attainment",
+     "meta": "QUOTA ATTAINMENT 2026",
+     "headline": "Median AE hits 70% of quota",
+     "total": 10,
+     "count": 7,
+     "in_label": "Hit ~70% of quota",
+     "out_label": "Fell short",
+     "source": "Source: Norwest 2026 B2B Benchmark via SaaStr",
+     "alt": "Median AE quota attainment is 70% in 2026, falling to 60% at companies above $100M in revenue. Source: Norwest 2026 B2B Benchmark via SaaStr."
+   },
+   {
+     "type": "big_stat",
+     "after_heading": "Why AI-Enabled Teams Are Pulling Ahead",
+     "meta": "QUOTA ATTAINMENT BY AI USE",
+     "value": "78%",
+     "line": "Median quota attainment for teams using AI for enablement, versus 60% for everyone else.",
+     "chips": ["AI-enabled: 78%", "Others: 60%", "61% hit 75%+ vs 30%"],
+     "source": "Source: Norwest 2026 B2B Benchmark via SaaStr",
+     "alt": "Teams using AI for enablement report 78% median quota attainment versus 60% for other teams. Source: Norwest 2026 B2B Benchmark via SaaStr."
+   },
+   {
+     "type": "framework",
+     "after_heading": "Building a Self-Sourced Pipeline System That Doesn't Burn Out Reps",
+     "meta": "SELF-SOURCED PIPELINE SYSTEM",
+     "headline": "Three moves to close the gap",
+     "items": [
+       {"title": "Track self-sourcing", "text": "Add self-sourced pipeline to the weekly numbers, not just closed-won."},
+       {"title": "Set coverage by win rate", "text": "Under 20% win rate needs 8.3x coverage, not the usual 3x."},
+       {"title": "Count LinkedIn as a channel", "text": "Track it like calls or emails, not an afterthought."}
+     ],
+     "source": "Source: Norwest 2026 B2B Benchmark via SaaStr",
+     "alt": "A three-step system for tracking self-sourced pipeline, setting coverage targets by win rate, and counting LinkedIn as a prospecting channel."
+   }
+ ]
+}
