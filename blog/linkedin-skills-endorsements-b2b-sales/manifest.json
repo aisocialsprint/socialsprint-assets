@@ -1,0 +1,45 @@
+[
+  {
+    "kind": "hero",
+    "metaphor": "compare",
+    "file": "hero.jpg",
+    "alt": "Profiles with endorsed skills get roughly 17 times more recruiter views than profiles without endorsements, per Cognism's LinkedIn statistics.",
+    "bytes": 50674
+  },
+  {
+    "kind": "bars",
+    "file": "01-bars.webp",
+    "alt": "89% of B2B sales professionals consider LinkedIn essential for closing deals, and 82% of B2B buyers review a seller's profile before accepting a meeting. Source: Cognism.",
+    "after_heading": "Why the Skills section gets ignored, and why that's a mistake",
+    "bytes": 30378
+  },
+  {
+    "kind": "big_stat",
+    "file": "02-big_stat.webp",
+    "alt": "59% of hirers say AI is already helping them discover candidates with skills they would not otherwise have found. Source: LinkedIn's 2026 Talent Report.",
+    "after_heading": "What the data says about skills and visibility",
+    "bytes": 32794
+  },
+  {
+    "kind": "framework",
+    "file": "03-framework.webp",
+    "alt": "Four rules for building a LinkedIn skills list worth endorsing: lead with proof, match buyer search terms, cut unendorsed skills, review quarterly.",
+    "after_heading": "Which skills B2B sellers should actually list",
+    "bytes": 53050
+  },
+  {
+    "kind": "checklist",
+    "file": "04-checklist.webp",
+    "alt": "A three-step checklist for building real LinkedIn endorsements: fix the skill list first, ask right after a win, run it quarterly as a team.",
+    "after_heading": "How endorsements actually work, and how to get ones that mean something",
+    "bytes": 44166
+  },
+  {
+    "kind": "analyser",
+    "file": "zz-analyser.webp",
+    "link": "https://socialsprint.co/profile-analyzer",
+    "alt": "LinkedIn profile score of 73 out of 100. Score your own profile free with the SocialSprint Profile Analyser.",
+    "after_heading": "__END__",
+    "bytes": 63758
+  }
+]
