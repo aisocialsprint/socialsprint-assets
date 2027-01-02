@@ -1,0 +1,45 @@
+[
+  {
+    "kind": "hero",
+    "metaphor": "compare",
+    "file": "hero.jpg",
+    "alt": "83% of B2B teams running AI SDRs report no tangible results, 11% are building some pipeline, and 3% have generated real revenue. Source: SaaStr survey by Jason Lemkin.",
+    "bytes": 60525
+  },
+  {
+    "kind": "bars",
+    "file": "01-bars.webp",
+    "alt": "Of companies running AI SDRs, 83% report no tangible results, 11% are building some pipeline, and 3% have generated real revenue. Source: SaaStr survey by Jason Lemkin.",
+    "after_heading": "The data: most AI SDR deployments are producing nothing",
+    "bytes": 29084
+  },
+  {
+    "kind": "quote",
+    "file": "02-quote.webp",
+    "alt": "Quote from Jason Lemkin, founder of SaaStr: No one needs to be sending more spam.",
+    "after_heading": "Why faster outreach did not mean more revenue",
+    "bytes": 20598
+  },
+  {
+    "kind": "bars",
+    "file": "03-bars.webp",
+    "alt": "C-level contacts reply to LinkedIn outreach at 6.98%, compared with 2.3% on cold email. Source: Reply.io.",
+    "after_heading": "The reply rate gap: a name and a profile still beat a bot",
+    "bytes": 21942
+  },
+  {
+    "kind": "framework",
+    "file": "04-framework.webp",
+    "alt": "A three-step split for AI SDR programmes: AI handles research and triage, the rep handles the relationship, and the team runs a weekly scorecard.",
+    "after_heading": "What the teams getting a return are doing differently",
+    "bytes": 45230
+  },
+  {
+    "kind": "analyser",
+    "file": "zz-analyser.webp",
+    "link": "https://socialsprint.co/profile-analyzer",
+    "alt": "LinkedIn profile score of 73 out of 100. Score your own profile free with the SocialSprint Profile Analyser.",
+    "after_heading": "__END__",
+    "bytes": 63758
+  }
+]

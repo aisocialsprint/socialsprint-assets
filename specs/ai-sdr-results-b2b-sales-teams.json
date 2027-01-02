@@ -1,0 +1,57 @@
+{
+  "slug": "ai-sdr-results-b2b-sales-teams",
+  "title": "AI SDR results: why 83% of B2B teams see nothing",
+  "hero": {
+    "metaphor": "compare",
+    "rows": [["No results", 83], ["Building pipeline", 11], ["Real revenue", 3]],
+    "value": "83%",
+    "label": "of AI SDR teams see nothing",
+    "alt": "83% of B2B teams running AI SDRs report no tangible results, 11% are building some pipeline, and 3% have generated real revenue. Source: SaaStr survey by Jason Lemkin."
+  },
+  "visuals": [
+    {
+      "type": "bars",
+      "after_heading": "The data: most AI SDR deployments are producing nothing",
+      "meta": "SaaStr survey",
+      "headline": "Where AI SDR budgets actually land",
+      "rows": [["No tangible results", 83], ["Building pipeline", 11], ["Real revenue", 3]],
+      "max": 100,
+      "source": "Source: SaaStr survey, Jason Lemkin",
+      "alt": "Of companies running AI SDRs, 83% report no tangible results, 11% are building some pipeline, and 3% have generated real revenue. Source: SaaStr survey by Jason Lemkin."
+    },
+    {
+      "type": "quote",
+      "after_heading": "Why faster outreach did not mean more revenue",
+      "mode": "person",
+      "name": "Jason Lemkin",
+      "role": "Founder, SaaStr",
+      "text": "No one needs to be sending more spam.",
+      "meta": "On AI SDR volume",
+      "source": "Source: SaaStr",
+      "alt": "Quote from Jason Lemkin, founder of SaaStr: No one needs to be sending more spam."
+    },
+    {
+      "type": "bars",
+      "after_heading": "The reply rate gap: a name and a profile still beat a bot",
+      "meta": "Reply.io outreach data",
+      "headline": "C-level reply rate by channel",
+      "rows": [["LinkedIn", 6.98], ["Cold email", 2.3]],
+      "max": 10,
+      "source": "Source: Reply.io",
+      "alt": "C-level contacts reply to LinkedIn outreach at 6.98%, compared with 2.3% on cold email. Source: Reply.io."
+    },
+    {
+      "type": "framework",
+      "after_heading": "What the teams getting a return are doing differently",
+      "meta": "The working split",
+      "headline": "Where AI stops and the rep starts",
+      "items": [
+        {"title": "AI: research", "text": "Account research, enrichment and first-pass triage."},
+        {"title": "Rep: relationship", "text": "Posting, commenting and replying in their own voice."},
+        {"title": "Team: scorecard", "text": "15-minute Monday review of who posted and what got a reply."}
+      ],
+      "source": "Source: SocialSprint analysis of the SaaStr survey",
+      "alt": "A three-step split for AI SDR programmes: AI handles research and triage, the rep handles the relationship, and the team runs a weekly scorecard."
+    }
+  ]
+}
